@@ -11,6 +11,15 @@ Real variables are represented by a variable with the suffix `#`, e.g. `B#` or `
 ### String
 String variables are represented by a variable with the suffix `$`, e.g. `C$` or `MYVAR$`. String variables are null-terminated C style sequences of 8 bit ASCII characters.
 
+## Builtin Variables
+
+* `TRUE`
+* `FALSE`
+* `PID`
+* `ARG$`
+* `PROGRAM$`
+* `PI#`
+
 ## Statements
 
 ## Builtin Functions
