@@ -5,6 +5,7 @@ The Retro Rocket operating system is built of a collection of programs running a
 `rocketsh` allows running of arbitrary BASIC programs, and will search initially under the `/programs` directory for programs it can run directly.
 
 ## Included Programs
+All included programs below are packaged with the operating system and can be found under the `/programs` directory.
 
 ### charmap
 Displays all ASCII characters between 33 and 127.
