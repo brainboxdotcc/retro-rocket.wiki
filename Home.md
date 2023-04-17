@@ -1,6 +1,63 @@
 # Welcome to the retro-rocket wiki!
 
-## BASIC programs
+The Retro Rocket operating system is built of a collection of programs running a dialect of BASIC called Retro Rocket BASIC. This dialect is similar to BBC BASIC. At the top level, once the kernel has mounted the boot file system (usually a CD ROM or a SATA hard drive) it will spawn an instance of `/programs/init` which contains the statements needed to get any other file systems mounted, and to start `rocketsh` which accepts user input.
+
+`rocketsh` allows running of arbitrary BASIC programs, and will search initially under the `/programs` directory for programs it can run directly.
+
+## Included Programs
+
+### charmap
+Displays all ASCII characters between 33 and 127.
+
+### delete
+Removes a file from the filesystem
+
+### dir
+Displays the files within a directory in the filesystem
+
+### eval
+Evaluates some BASIC code
+
+### fstest
+A test program to demonstrate file I/O. Opens itself and dumps out the ASCII values of each character as it reads it.
+
+### graphicstest
+Demonstrates graphics statements by drawing rectangles, triangles and circles on the screen.
+
+### host
+Resolves a hostname
+
+### init
+The initialisation script ran on bootup, mounts filesystems and launches `rocketsh`
+
+### ip
+Returns IP address information for any online network interfaces
+
+### list
+Outputs the ASCII contents of a file, mainly useful for BASIC programs.
+
+### mkdir
+Create a new directory in the filesystem
+
+### proclist
+List active processes and their information
+
+### rmdir
+Remove a directory from the filesystem
+
+### rocketsh
+The interactive shell used to execute commands and run programs. Launched by `init`.
+
+### sine
+A graphics demonstration program which displays a gradient filled sine wave on screen
+
+### socktest
+A socket demonstration program which connects to a remote server and outputs the contents of a HTTP request
+
+### test
+A generic test program which demonstrates some trivial functionality of the Retro Rocket BASIC language such as procedures, functions, and loops.
+
+## Creating BASIC programs
 
 Programs in Retro Rocket are simialar in strucuture to a BBC BASIC program. Each line is numbered, and each number must be greater than the line number before it. It is possible to have gaps in the numbering.
 
