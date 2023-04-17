@@ -341,19 +341,76 @@ Returns the height of the current terminal in characters
 ### Real Functions
 
 #### SIN
+```basic
+SIN(real-expression)
+```
+Returns the sine of the provided expression
+
 #### COS
+```basic
+COS(real-expression)
+```
+Returns the cosine of the provided expression
+
 #### TAN
+```basic
+TAN(real-expression)
+```
+Returns the tangent of the provided expression
+
 #### POW
+```basic
+POW(real-expression, real-expression)
+```
+Raises the first expression to the power of the second expression and returns the result
 
 ### String Functions
 
 #### NETINFO$
+```basic
+NETINFO(string-expression)
+```
+Returns network confdiguration settings. The string-expression should be one of:
+* `ip` - Returns the current IP address
+* `gw` - Returns the gateway address
+* `mask` - Returns the network mask
+* `dns` - Returns the DNS server address
+
 #### DNS$
+```basic
+DNS$(string-expression)
+```
+Resolves a hostname, returning the resolved version as an IP string.
+
 #### LEFT$
+```basic
+LEFT$(string-expression, integer-expression)
+```
+Returns the leftmost integer-expression characters of string-expression.
+
 #### MID$
+```basic
+MID$(string-expression, integer-expression, integer-expression)
+```
+Returns a substring of string-expression, starting at the first integer parameter offset and extending for a length of the second parameter.
+
 #### CHR$
+```basic
+CHR$(integer-expression)
+```
+Returns the ASCII character represented by the integer expression
+
 #### READ$
+```basic
+READ$(integer-expression)
+```
+Read a full line from a file until the next carriage return or end of file, using the file handle specified by the integer-expression.
+
 #### GETNAME$
+```basic
+GETNAME$(string-expression, integer-expression)
+```
+Returns the file name for an entry in a directory, the integer expression is an index between 0 and `GETNAMECOUNT`
 
 #### GETPROCNAME$
 ```basic
@@ -362,4 +419,13 @@ GETPROCNAME$(integer-expression)
 Returns the process name for a running process, the integer expression is an index between 0 and `GETPROCCOUNT`
 
 #### RAMDISK$
+```basic
+RAMDISK$(string-expression)
+```
+Create a ramdisk device with the content of a separate block device who's name is in the string-expression. Returns the name of the new block device.
+
 #### RAMDISK
+```basic
+RAMDISK(integer-expression, integer-expression)
+```
+Create a ramdisk device of X blocks each block being Y bytes, where X and Y are the two integer-expression values. Note that the block device will be unformatted, and cannot be immediately mounted to a mountpoint. Returns the name of the new block device.
