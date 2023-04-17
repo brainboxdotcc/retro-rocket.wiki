@@ -51,7 +51,10 @@ In the documentation below, the following parameter types are used:
 ```basic
 LET variable-name = expression
 ```
-Declares a new variable. This keyword is completely optional.
+```basic
+variable-name = expression
+```
+Declares a new variable. This keyword is completely optional, and a variable may be declared or modified with or without it.
 
 #### PRINT
 ```basic
