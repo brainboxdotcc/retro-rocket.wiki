@@ -22,15 +22,28 @@ String variables are represented by a variable with the suffix `$`, e.g. `C$` or
 
 ## Statements
 
+### Parameter types
+In the documentation below, the following parameter types are used:
+* `statement` Another single statement, and its parameters where applicable.
+* `integer-expression` A mathematical expression or simple value that evaluates to an integer value, e.g. `7` or `A + 6`.
+* `real-expression` A mathematical expression or simple value that evaluates to a real value, e.g. `7.5` or `A# + 2.8 + B`.
+* `string-expression` A string expression or simple constant value that evaluates to a string value, e.g. `"hello"` or `"hi " + A$`
+* `expression` Any of the three parameter types above, where the value should match whatever is applicable, e.g. string-expression for a string variable, etc.
+* `string-variable` A string variable name, e.g. `mystr$`
+* `integer-variable` An integer variable name, e.g. `val`
+* `real-varaible` A real varaible name, e.g. `radius#`
+* `variable-name` Any valid variable name from the types shown above
+* `printable` A list of **one or more of all of the above choices**, separated by `,` or `;`, and optionally terminated by a `;`. If the list is not terminated by a `;` symbol, a line feed is added to the end of the output created. When separating values, a `,` causes the values to be separated by tabulation, otherwise there is no spacing between the values.
+
 #### LET
 ```basic
-LET varname = value
+LET variable-name = expression
 ```
 Declares a new variable. This keyword is completely optional.
 
 #### PRINT
 ```basic
-PRINT expression
+PRINT printable
 ```
 Outputs text to the screen at the current cursor position.
 
@@ -109,24 +122,121 @@ CLOSE numeric-variable
 Close a currently open file handle and flush any pending writes.
 
 #### DEF
+```basic
+DEF FNname(variable-name,...)
+DEF PROCname(variable-name,...)
+```
+Define a new function or procedure. The parameter list is optional. A function is ended by starting a line with an `=` symbol, to indicate the return value, whereas a procedure returns no value, and its end is indicated by the `RETURN` statement.
+
 #### PROC
+```basic
+PROCname(varaible-name,...)
+```
+Call a procedure. The variables passed must match the type and number specified where the procedure was defined. When complete, the procedure will return to the statement after where it was called.
+
 #### FN
+```basic
+FNname(varaible-name,...) (as part of an expression)
+```
+Call a function. The variables passed, and the return type must match the type and number specified where the procedure was defined. To define a function that returns a real number, the name must end with `#`, and to return a string, the function name must end with `$`. When complete, the function will return the value into the expression where it was called.
+
 #### END
+```basic
+END
+```
+End execution of the current program, returning control to whichever program started it.
+
 #### REM
+```basic
+REM any-text
+```
+Add a remark (comment) to a program. The entire line after the `REM` statement is ignored.
+
 #### GLOBAL
+```basic
+GLOBAL variable-name = expression
+```
+Declare a variable, but mark it as `GLOBAL`, meaning its value is copied (not referenced) to any programs this program creates. This is used to pass command line parameters to your program by `rocketsh`.
+
 #### SOCKREAD
+```basic
+SOCKREAD integer-variable, variable
+```
+Read data from an open TCP socket represented by the integer variable, into the second variable which may be a string, integer or real value. The scemantics of this statement operate identically to `INPUT`, as in this call blocks your program until enough data is read from the socket to satisfy a valid value.
+
 #### SOCKWRITE
+```basic
+SOCKWRITE integer-variable, printable
+```
+Write data to an open TCP socket represented by the integer variable, from the printable content specified by printable. The scemantics are identical to the PRINT function.
+
 #### CONNECT
+```basic
+CONNECT integer-variable, string-expression, integer-expression
+```
+Connect to a TCP socket. The first parameter is an integer variable (if it does not exist, it will be created) to receive a handle to the connection for use with `SOCKREAD`, `SOCKWRITE` and `SOCKCLOSE`.  The second parameter is a string representation of the IP address, to resolve a hostname to an IP address string use the `DNS$` function. The final parameter is the port number to connect to.
+
+On failure to connect, the integer variable will be less than zero.
+
 #### SOCKCLOSE
+``basic
+SOCKCLOSE integer-variable
+```
+Close a TCP socket. The parameter should be an integer variable containing the handle allocated by the `CONNECT` statement.
+
 #### CLS
+```basic
+CLS
+```
+Clear the screen and home the cursor to the top left of the screen.
+
 #### GCOL
+```basic
+GCOL integer-expression
+```
+Change the current graphics colour. The graphics colour is represented as a 32 bit value where each 8 bit segment refers to one of alpha, red, green or blue in that order. You can use the `RGB()` function to define these values in a user friendly way from three integer values.
+
 #### LINE
+```basic
+LINE integer-expression, integer-expression, integer-expression, integer-expression
+```
+Draw a line from the first two X,Y coordinates to the last two X,Y coordinates using the current graphics colour (`GCOL`).
+
 #### TRIANGLE
+```basic
+TRIANGLE integer-expression, integer-expression, integer-expression, integer-expression, integer-expression, integer-expression
+```
+Draw a filled triangle between the three sets of X,Y coordinates using the current graphics colour (`GCOL`).
+
 #### RECTANGLE
+```basic
+RECTANGLE integer-expression, integer-expression, integer-expression, integer-expression
+```
+Draw a filled horizonally aligned rectangle between the two sets of X,Y coordinates using the current graphics colour (`GCOL`).
+
 #### CIRCLE
+```basic
+CIRCLE integer-expression, integer-expression, integer-expression
+```
+Draw a filled circle with its centre at the X,Y coordinates of the first two paramters with radius of the final parameter using the current graphics colour (`GCOL`).
+
 #### POINT
+```basic
+POINT integer-expression, integer-expression
+```
+Draw a single pixel point at thee X,Y coordinates of the two paramters using the current graphics colour (`GCOL`).
+
 #### GOTOXY
+```basic
+GOTOXY integer-expression,integer-expression
+```
+Move the text cursor to the coordinates provided by the given integer values.
+
 #### WRITE
+```basic
+WRITE integer-variable, printable
+```
+Write data to an open file represented by the integer variable, from the printable content specified by printable. The scemantics are identical to the PRINT function.
 
 ## Builtin Functions
 
