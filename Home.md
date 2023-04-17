@@ -9,6 +9,7 @@ All included programs below are packaged with the operating system and can be fo
 
 ### charmap
 Displays all ASCII characters between 33 and 127.
+![image](https://user-images.githubusercontent.com/1556794/232543409-5ba33ff4-7a89-46cd-8328-1c8d297e7a5c.png)
 
 ### delete [full pathname]
 Removes a file from the filesystem
@@ -18,42 +19,53 @@ Displays the files within a directory in the filesystem
 
 ### eval [basic code]
 Evaluates some BASIC code
+![image](https://user-images.githubusercontent.com/1556794/232543678-e31fe14c-6625-4477-8791-587ee841b0d7.png)
 
 ### fstest
 A test program to demonstrate file I/O. Opens itself and dumps out the ASCII values of each character as it reads it.
+![image](https://user-images.githubusercontent.com/1556794/232543787-0757cee6-5e45-4121-a852-065fc00805f0.png)
 
 ### graphicstest
 Demonstrates graphics statements by drawing rectangles, triangles and circles on the screen.
+![image](https://user-images.githubusercontent.com/1556794/232543833-302a41ea-3246-4700-b794-1471927f7a20.png)
 
 ### host [DNS hostname]
 Resolves a hostname
+![image](https://user-images.githubusercontent.com/1556794/232543942-04ca0169-f1e6-45a4-8d08-2cc89858246c.png)
 
 ### init
 The initialisation script ran on bootup, mounts filesystems and launches `rocketsh`
+![image](https://user-images.githubusercontent.com/1556794/232544168-b1dab801-832b-42ff-88ec-807e27ca0ee5.png)
 
 ### ip
 Returns IP address information for any online network interfaces
+![image](https://user-images.githubusercontent.com/1556794/232544246-5687d16e-c247-4591-81ed-9b4cebe9a528.png)
 
 ### list [full pathname]
 Outputs the ASCII contents of a file, mainly useful for BASIC programs.
+![image](https://user-images.githubusercontent.com/1556794/232544451-7efb5b5c-0693-4a93-9576-2a9730fd9443.png)
 
 ### mkdir [full pathname]
 Create a new directory in the filesystem
 
 ### proclist
 List active processes and their information
+![image](https://user-images.githubusercontent.com/1556794/232544740-ae200abb-8c0d-4c15-960e-13406c9044d1.png)
 
 ### rmdir [full pathname]
 Remove a directory from the filesystem
 
 ### rocketsh
 The interactive shell used to execute commands and run programs. Launched by `init`.
+![image](https://user-images.githubusercontent.com/1556794/232544878-7dc6d1a7-358c-400e-9aaa-3346aaa7bbb5.png)
 
 ### sine
 A graphics demonstration program which displays a gradient filled sine wave on screen
+![image](https://user-images.githubusercontent.com/1556794/232545023-9d8ab05d-77bc-4d5e-93e9-4143f6c43bc9.png)
 
 ### socktest
 A socket demonstration program which connects to a remote server and outputs the contents of a HTTP request
+![image](https://user-images.githubusercontent.com/1556794/232545129-76e066c7-ea8c-493e-921d-282a42f163e3.png)
 
 ### test
 A generic test program which demonstrates some trivial functionality of the Retro Rocket BASIC language such as procedures, functions, and loops.
