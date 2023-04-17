@@ -9,13 +9,13 @@ The Retro Rocket operating system is built of a collection of programs running a
 ### charmap
 Displays all ASCII characters between 33 and 127.
 
-### delete
+### delete [full pathname]
 Removes a file from the filesystem
 
-### dir
+### dir [full pathname]
 Displays the files within a directory in the filesystem
 
-### eval
+### eval [basic code]
 Evaluates some BASIC code
 
 ### fstest
@@ -24,7 +24,7 @@ A test program to demonstrate file I/O. Opens itself and dumps out the ASCII val
 ### graphicstest
 Demonstrates graphics statements by drawing rectangles, triangles and circles on the screen.
 
-### host
+### host [DNS hostname]
 Resolves a hostname
 
 ### init
@@ -33,16 +33,16 @@ The initialisation script ran on bootup, mounts filesystems and launches `rocket
 ### ip
 Returns IP address information for any online network interfaces
 
-### list
+### list [full pathname]
 Outputs the ASCII contents of a file, mainly useful for BASIC programs.
 
-### mkdir
+### mkdir [full pathname]
 Create a new directory in the filesystem
 
 ### proclist
 List active processes and their information
 
-### rmdir
+### rmdir [full pathname]
 Remove a directory from the filesystem
 
 ### rocketsh
