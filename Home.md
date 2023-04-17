@@ -243,21 +243,100 @@ Write data to an open file represented by the integer variable, from the printab
 ### Integer Functions
 
 #### ABS
+```basic
+ABS(numeric-expression)
+```
+Return the absolute value of a numeric expression, e.g. negative values are made positive.
+
 #### LEN
+```basic
+LEN(string-expression)
+```
+Returns the length in ASCII characters of a string expression 
+
 #### OPENIN
+```BASIC
+OPENIN(string-expression)
+```
+Opens a file for input (reading), returning an integer file handle used for `READ` and `CLOSE`.
+
 #### OPENOUT
+```BASIC
+OPENOUT(string-expression)
+```
+Opens a file for output (writing), returning an integer file handle used for `WRITE` and `CLOSE`.
+
 #### OPENUP
+```BASIC
+OPENUP(string-expression)
+```
+Opens a file for input and output (reading and writing), returning an integer file handle used for `READ`, `WRITE` and `CLOSE`.
+
 #### EOF
+```basic
+EOF(integer-variable)
+```
+Returns true if the end of the file has been reached, false if otherwise.
+
 #### READ
+```basic
+READ(integer-variable)
+```
+Returns a single byte value read from a file.
+
 #### INSTR
+```basic
+INSTR(string-expression, string-expression)
+```
+Returns `TRUE` if the first expression is contained in the second expression.
+
 #### ASC
+```basic
+ASC(string-expression)
+```
+Returns the ASCII value of the first character of the string expression.
+
 #### GETNAMECOUNT
+```basic
+GETNAMECOUNT(string-expression)
+```
+Returns the number of files in the directory represented by the string expression.
+
 #### GETSIZE
+```basic
+GETSIZE(string-expression, integer-expression)
+```
+Returns the size of a file in a directory. The string expression is a directory path, and the integer expression is an index between 0 and `GETNAMECOUNT()` for the same directory.
+
 #### GETPROCCOUNT
+```basic
+GETPROCCOUNT
+```
+Returns the number of running processes.
+
 #### GETPROCID
+```basic
+GETPROCID(integer-expression)
+```
+Returns the process ID for a running process, the integer expression is an index between 0 and `GETPROCCOUNT`
+
 #### RGB
+```basic
+RGB(integer-expression, integer-expression, integer-expression)
+```
+Returns an RGB value from three integer values between 0 and 255.
+
 #### TERMWIDTH
+```basic
+TERMWIDTH
+```
+Returns the width of the current terminal in characters
+
 #### TERMHEIGHT
+```basic
+TERMHEIGHT
+```
+Returns the height of the current terminal in characters
 
 ### Real Functions
 
@@ -275,6 +354,12 @@ Write data to an open file represented by the integer variable, from the printab
 #### CHR$
 #### READ$
 #### GETNAME$
+
 #### GETPROCNAME$
+```basic
+GETPROCNAME$(integer-expression)
+```
+Returns the process name for a running process, the integer expression is an index between 0 and `GETPROCCOUNT`
+
 #### RAMDISK$
 #### RAMDISK
