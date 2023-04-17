@@ -33,7 +33,7 @@ Demonstrates graphics statements by drawing rectangles, triangles and circles on
 
 ![image](https://user-images.githubusercontent.com/1556794/232546522-b739adbd-79fb-4618-84b0-0c8db41cbadf.png)
 
-### host [DNS hostname]
+### host [hostname]
 Resolves a hostname
 
 ![image](https://user-images.githubusercontent.com/1556794/232543942-04ca0169-f1e6-45a4-8d08-2cc89858246c.png)
