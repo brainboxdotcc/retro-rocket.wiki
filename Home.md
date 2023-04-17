@@ -53,6 +53,8 @@ String variables are represented by a variable with the suffix `$`, e.g. `C$` or
 #### RECTANGLE
 #### CIRCLE
 #### POINT
+#### GOTOXY
+#### WRITE
 
 ## Builtin Functions
 
@@ -61,6 +63,8 @@ String variables are represented by a variable with the suffix `$`, e.g. `C$` or
 #### ABS
 #### LEN
 #### OPENIN
+#### OPENOUT
+#### OPENUP
 #### EOF
 #### READ
 #### INSTR
@@ -70,7 +74,8 @@ String variables are represented by a variable with the suffix `$`, e.g. `C$` or
 #### GETPROCCOUNT
 #### GETPROCID
 #### RGB
-
+#### TERMWIDTH
+#### TERMHEIGHT
 
 ### Real Functions
 
