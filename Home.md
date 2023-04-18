@@ -323,9 +323,9 @@ POINT integer-expression, integer-expression
 ```
 Draw a single pixel point at thee X,Y coordinates of the two paramters using the current graphics colour (`GCOL`).
 
-#### GOTOXY
+#### CURSOR
 ```basic
-GOTOXY integer-expression,integer-expression
+CURSOR integer-expression,integer-expression
 ```
 Move the text cursor to the coordinates provided by the given integer values.
 
