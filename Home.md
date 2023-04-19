@@ -464,6 +464,18 @@ TERMHEIGHT
 ```
 Returns the height of the current terminal in characters
 
+#### CURRENTX
+```basic
+CURRENTX
+```
+Returns the current X text cursor position on the terminal in character cells
+
+#### CURRENTY
+```basic
+CURRENTY
+```
+Returns the current Y text cursor position on the terminal in character cells
+
 ### Real Functions
 
 #### SIN
