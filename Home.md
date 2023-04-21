@@ -101,7 +101,7 @@ If the first character of your program is not a digit, the program is assumed to
 
 ## Variable Types
 
-Data within a program you wish to work with should be declared and stored as variables. Retro Rocket BASIC supports three types of variable:
+Data within a program you wish to work with should be declared and stored as variables. Retro Rocket BASIC supports three types of scalar variable, plus array types:
 
 ### Integer
 Integer variables are represented by any variable without a suffix, e.g. `A` or `MYVAR`. Integer variables are 64 bit signed values.
@@ -111,6 +111,9 @@ Real variables are represented by a variable with the suffix `#`, e.g. `B#` or `
 
 ### String
 String variables are represented by a variable with the suffix `$`, e.g. `C$` or `MYVAR$`. String variables are null-terminated C style sequences of 8 bit ASCII characters.
+
+### Array
+Arrays of variables are represented by a variable (with a valid suffix or no suffix, as above) and suffixed further by an array *subscript*, e.g. an index into the array, zero based, and surrounded by brackets. For example to access array element 50 from an array of strings you would access it in the form `myarray$(50)`. Arrays must be allocated by the `DIM` statement, and can be dynamically extended using `REDIM`.
 
 ## Builtin Variables
 
@@ -156,6 +159,18 @@ Outputs text to the screen at the current cursor position.
 IF expression THEN statement ELSE statement
 ```
 Executes statements if an expression evaluates to true
+
+### DIM
+```basic
+DIM variable-name,integer-expression
+```
+Declare an array of variables of size defined by the expression. The type of variables stored in the array is determined by the type of variable-name. Arrays are zero-indexed and range checked, so the lowest value you may store in an array is 0 and the highest is integer-expression - 1.
+
+### REDIM
+```basic
+REDIM variable-name,integer-expression
+```
+Extend an array of variables to the new size defined by the expression. You cannot shrink an array, only increase its size past the original allocation, this is to prevent loss of data already stored in the array. The type of variables stored in the array is determined by the type of variable-name. Arrays are zero-indexed and range checked, so the lowest value you may store in an array is 0 and the highest is integer-expression - 1.
 
 #### CHAIN
 ```basic
