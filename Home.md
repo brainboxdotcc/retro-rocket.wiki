@@ -449,7 +449,7 @@ Returns the number of files in the directory represented by the string expressio
 ```basic
 GETSIZE(string-expression, integer-expression)
 ```
-Returns the size of a file in a directory. The string expression is a directory path, and the integer expression is an index between 0 and `GETNAMECOUNT()` for the same directory.
+Returns the size of a file in a directory. The string expression is a directory path, and the integer expression is an index between 0 and `GETNAMECOUNT() - 1` for the same directory.
 
 #### GETPROCCOUNT
 ```basic
@@ -461,7 +461,19 @@ Returns the number of running processes.
 ```basic
 GETPROCID(integer-expression)
 ```
-Returns the process ID for a running process, the integer expression is an index between 0 and `GETPROCCOUNT`
+Returns the process ID for a running process, the integer expression is an index between 0 and `GETPROCCOUNT - 1`
+
+#### GETPROCPARENT
+```basic
+GETPROCPARENT(integer-expression)
+```
+Returns the parent process ID for a running process, the integer expression is an index between 0 and `GETPROCCOUNT - 1`
+
+#### GETPROCCPUID
+```basic
+GETPROCCPUID(integer-expression)
+```
+Returns the process CPU ID for a running process, the integer expression is an index between 0 and `GETPROCCOUNT - 1`
 
 #### RGB
 ```basic
@@ -565,13 +577,13 @@ Read a full line from a file until the next carriage return or end of file, usin
 ```basic
 GETNAME$(string-expression, integer-expression)
 ```
-Returns the file name for an entry in a directory, the integer expression is an index between 0 and `GETNAMECOUNT`
+Returns the file name for an entry in a directory, the integer expression is an index between 0 and `GETNAMECOUNT - 1`
 
 #### GETPROCNAME$
 ```basic
 GETPROCNAME$(integer-expression)
 ```
-Returns the process name for a running process, the integer expression is an index between 0 and `GETPROCCOUNT`
+Returns the process name for a running process, the integer expression is an index between 0 and `GETPROCCOUNT - 1`
 
 #### RAMDISK$
 ```basic
