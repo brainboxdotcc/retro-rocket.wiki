@@ -191,6 +191,8 @@ Sets the current text background colour to the matching integer-expression. The 
 #### FOR
 ```basic
 FOR numeric-variable = numeric-expression TO numeric-expression
+NEXT 
+
 FOR numeric-variable = numeric-expression TO numeric-expression STEP numeric-expression
 NEXT
 ```
@@ -199,6 +201,9 @@ Loop until the variable reaches the end condition. If the `STEP` expression eval
 #### NEXT
 ```basic
 FOR numeric-variable = numeric-expression TO numeric-expression
+NEXT 
+
+FOR numeric-variable = numeric-expression TO numeric-expression STEP numeric-expression
 NEXT
 ```
 Loop until the variable reaches the end condition.
