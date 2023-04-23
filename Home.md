@@ -59,7 +59,7 @@ Create a new directory in the filesystem
 ### proclist
 List active processes and their information
 
-![image](https://user-images.githubusercontent.com/1556794/232544740-ae200abb-8c0d-4c15-960e-13406c9044d1.png)
+![image](https://user-images.githubusercontent.com/1556794/233813683-490422df-594b-4078-8735-9a4b3167e132.png)
 
 ### rmdir [full pathname]
 Remove a directory from the filesystem
