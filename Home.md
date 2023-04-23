@@ -505,6 +505,24 @@ CURRENTY
 ```
 Returns the current Y text cursor position on the terminal in character cells
 
+#### MEMORY
+```basic
+MEMORY
+```
+Returns the total memory, used and free, for all BASIC programs and the operating system in bytes
+
+#### MEMUSED
+```basic
+MEMUSED
+```
+Returns the total memory used by all BASIC programs and the operating system in bytes
+
+#### MEMFREE
+```
+MEMFREE
+```
+Returns the total free memory for all BASIC programs and the operating system in bytes
+
 ### Real Functions
 
 #### SIN
