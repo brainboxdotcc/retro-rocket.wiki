@@ -186,12 +186,15 @@ BACKGROUND integer-expression
 ```
 Sets the current text background colour to the matching integer-expression. The background colours are VGA colours, set via ANSI escape codes.
 
+![image](https://user-images.githubusercontent.com/1556794/233865114-a7645f72-f13e-4648-9d18-ccd49e4aa389.png)
+
 #### FOR
 ```basic
 FOR numeric-variable = numeric-expression TO numeric-expression
+FOR numeric-variable = numeric-expression TO numeric-expression STEP numeric-expression
 NEXT
 ```
-Loop until the variable reaches the end condition.
+Loop until the variable reaches the end condition. If the `STEP` expression evaluates to a negative value, then the variable will decrement to the lower value.
 
 #### NEXT
 ```basic
@@ -557,13 +560,15 @@ Raises the first expression to the power of the second expression and returns th
 
 #### NETINFO$
 ```basic
-NETINFO(string-expression)
+NETINFO$(string-expression)
 ```
 Returns network confdiguration settings. The string-expression should be one of:
 * `ip` - Returns the current IP address
 * `gw` - Returns the gateway address
 * `mask` - Returns the network mask
 * `dns` - Returns the DNS server address
+
+![image](https://user-images.githubusercontent.com/1556794/233865101-f9c39694-5a63-4163-921b-c2b5a23cb4ce.png)
 
 #### DNS$
 ```basic
