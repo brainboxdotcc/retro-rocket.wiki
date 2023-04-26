@@ -569,6 +569,18 @@ Raises the first expression to the power of the second expression and returns th
 
 ### String Functions
 
+#### UPPER$
+```basic
+UPPER$(string-expression)
+```
+Convert a string expression to upper case, using ASCII case folding rules.
+
+#### LOWER$
+```basic
+LOWER$(string-expression)
+```
+Convert a string expression to lower case, using ASCII case folding rules.
+
 #### INKEY$
 ```basic
 INKEY$
