@@ -186,7 +186,7 @@ BACKGROUND integer-expression
 ```
 Sets the current text background colour to the matching integer-expression. The background colours are VGA colours, set via ANSI escape codes.
 
-![image](https://user-images.githubusercontent.com/1556794/233865114-a7645f72-f13e-4648-9d18-ccd49e4aa389.png)
+![image](https://user-images.githubusercontent.com/1556794/234695104-af3fd095-a0fe-4a69-85e9-9db698466caa.png)
 
 #### FOR
 ```basic
@@ -240,9 +240,11 @@ Pause the program waiting for user input, which will be echoed to the terminal. 
 
 #### COLOUR/COLOR
 ```basic
-COLOR 14
+COLOUR 14
 ```
 Change the foreground colour to a VGA colour code. The default colour of the terminal is 7, e.g. white.
+
+![image](https://user-images.githubusercontent.com/1556794/234695075-9097ef8c-6d94-4736-ab62-bfdbc7696f0c.png)
 
 #### EVAL
 ```basic
