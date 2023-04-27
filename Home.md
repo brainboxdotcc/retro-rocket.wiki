@@ -74,6 +74,16 @@ A graphics demonstration program which displays a gradient filled sine wave on s
 
 ![image](https://user-images.githubusercontent.com/1556794/232545023-9d8ab05d-77bc-4d5e-93e9-4143f6c43bc9.png)
 
+### edit
+A WYSIWYG editor, similar to GNU `nano` or MS-DOS `edit`. The editor can edit and save text files onto the file system.
+
+![image](https://user-images.githubusercontent.com/1556794/234732885-d989113b-5a7b-46f3-a50c-eed3e5f87614.png)
+
+### irc
+The Satellite IRC client. This is a simple IRC client specifically made for Retro Rocket OS. It is still in development, and command line parameters will follow soon.
+
+![image](https://user-images.githubusercontent.com/1556794/234732819-96e9b26a-0a1a-4ef4-b50f-4e52e828e6d9.png)
+
 ### socktest
 A socket demonstration program which connects to a remote server and outputs the contents of a HTTP request
 
