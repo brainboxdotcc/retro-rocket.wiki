@@ -184,6 +184,19 @@ REDIM variable-name,integer-expression
 ```
 Extend or reduce the size of an array of variables to the new size defined by the expression. If you shrink the array to a size less than it's current size, any elements between the old maximum and new maximum are permanently lost. The type of variables stored in the array is determined by the type of variable-name. Arrays are zero-indexed and range checked, so the lowest value you may store in an array is 0 and the highest is integer-expression - 1. Calling REDIM with the existing size (e.g. not changing it's capacity) is an non-op.
 
+#### PUSH
+```basic
+PUSH variable-name,integer-expression
+```
+Given an array named by variable-name, insert an entry which is an empty string (for string arrays) or zero (for integer and real arrays) at the position indicated by integer-expression and move all other elements down the array to make space. Note that PUSH does not extend the actual array size, the last item will therefore be pushed "off the end of the array" and lost. To actually resize the array (if you want to) call `REDIM` first.
+
+
+#### POP
+```basic
+POP variable-name,integer-expression
+```
+Given an array named by variable-name, remove the entry at the position indicated by integer-expression and move all other elements up the array to fill the space. The final element in the array is then filled with an empty string (for string arrays) or zero (for integer and real arrays) Note that POP does not reduce the actual array size. To actually resize the array (if you want to) call `REDIM` first.
+
 #### CHAIN
 ```basic
 CHAIN string-expression
