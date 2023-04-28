@@ -4,7 +4,10 @@ The Retro Rocket operating system is built of a collection of programs running a
 
 `rocketsh` allows running of arbitrary BASIC programs, and will search initially under the `/programs` directory for programs it can run directly.
 
-* [Included Programs](https://github.com/brainboxdotcc/retro-rocket/wiki/Included-Programs)
+Included Programs
+
+All included programs below are packaged with the operating system and can be found under the /programs directory
+
   * [charmap](https://github.com/brainboxdotcc/retro-rocket/wiki/charmap)
   * [delete](https://github.com/brainboxdotcc/retro-rocket/wiki/delete-full-pathname)
   * [dir](https://github.com/brainboxdotcc/retro-rocket/wiki/dir-full-pathname)
