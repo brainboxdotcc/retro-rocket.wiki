@@ -12,84 +12,84 @@ Displays all ASCII characters between 33 and 127.
 
 ![image](https://user-images.githubusercontent.com/1556794/232543409-5ba33ff4-7a89-46cd-8328-1c8d297e7a5c.png)
 
-### delete [full pathname]
+[delete full pathname]
 Removes a file from the filesystem
 
-### dir [full pathname]
+[dir full pathname]
 Displays the files within a directory in the filesystem
 
-### eval [basic code]
+[eval basic code]
 Evaluates some BASIC code
 
 ![image](https://user-images.githubusercontent.com/1556794/232543678-e31fe14c-6625-4477-8791-587ee841b0d7.png)
 
-### fstest
+[fstest]
 A test program to demonstrate file I/O. Opens itself and dumps out the ASCII values of each character as it reads it.
 
 ![image](https://user-images.githubusercontent.com/1556794/232543787-0757cee6-5e45-4121-a852-065fc00805f0.png)
 
-### graphicstest
+[graphicstest]
 Demonstrates graphics statements by drawing rectangles, triangles and circles on the screen.
 
 ![image](https://user-images.githubusercontent.com/1556794/232546522-b739adbd-79fb-4618-84b0-0c8db41cbadf.png)
 
-### host [hostname]
+[host hostname]
 Resolves a hostname
 
 ![image](https://user-images.githubusercontent.com/1556794/232543942-04ca0169-f1e6-45a4-8d08-2cc89858246c.png)
 
-### init
+[init]
 The initialisation script ran on bootup, mounts filesystems and launches `rocketsh`
 
 ![image](https://user-images.githubusercontent.com/1556794/232544168-b1dab801-832b-42ff-88ec-807e27ca0ee5.png)
 
-### ip
+[ip]
 Returns IP address information for any online network interfaces
 
 ![image](https://user-images.githubusercontent.com/1556794/232544246-5687d16e-c247-4591-81ed-9b4cebe9a528.png)
 
-### list [full pathname]
+[list full pathname]
 Outputs the ASCII contents of a file, mainly useful for BASIC programs.
 
 ![image](https://user-images.githubusercontent.com/1556794/232544451-7efb5b5c-0693-4a93-9576-2a9730fd9443.png)
 
-### mkdir [full pathname]
+[mkdir full pathname]
 Create a new directory in the filesystem
 
-### proclist
+[proclist]
 List active processes and their information
 
 ![image](https://user-images.githubusercontent.com/1556794/233813683-490422df-594b-4078-8735-9a4b3167e132.png)
 
-### rmdir [full pathname]
+[rmdir full pathname]
 Remove a directory from the filesystem
 
-### rocketsh
+[rocketsh]
 The interactive shell used to execute commands and run programs. Launched by `init`.
 
 ![image](https://user-images.githubusercontent.com/1556794/232544878-7dc6d1a7-358c-400e-9aaa-3346aaa7bbb5.png)
 
-### sine
+[sine]
 A graphics demonstration program which displays a gradient filled sine wave on screen
 
 ![image](https://user-images.githubusercontent.com/1556794/232545023-9d8ab05d-77bc-4d5e-93e9-4143f6c43bc9.png)
 
-### edit
+[edit]
 A WYSIWYG editor, similar to GNU `nano` or MS-DOS `edit`. The editor can edit and save text files onto the file system.
 
 ![image](https://user-images.githubusercontent.com/1556794/234732885-d989113b-5a7b-46f3-a50c-eed3e5f87614.png)
 
-### irc
+[irc]
 The Satellite IRC client. This is a simple IRC client specifically made for Retro Rocket OS. It is still in development, and command line parameters will follow soon.
 
 ![image](https://user-images.githubusercontent.com/1556794/234732819-96e9b26a-0a1a-4ef4-b50f-4e52e828e6d9.png)
 
-### socktest
+[socktest]
 A socket demonstration program which connects to a remote server and outputs the contents of a HTTP request
 
 ![image](https://user-images.githubusercontent.com/1556794/232545129-76e066c7-ea8c-493e-921d-282a42f163e3.png)
 
-### test
+[test]
 A generic test program which demonstrates some trivial functionality of the Retro Rocket BASIC language such as procedures, functions, and loops.
 
 ## Creating BASIC programs
@@ -102,7 +102,7 @@ Variables may be declared, of the three types listed below. For each of these va
 
 For an example of programs in the operating system see the [/os/programs](https://github.com/brainboxdotcc/retro-rocket/tree/master/os/programs) directory.
 
-### Automatic line numbering
+[Automatic line numbering]
 
 Line numbering in Retro Rocket BASIC is an all-or-nothing affair. Retro Rocket will examine your program when it loads it, and if the first character is a digit, the program is assumed to be line numbered. The line numbers you specify will be used without any adjustment, this will effectively enable use of `GOTO` and `GOSUB` in your program.
 
@@ -113,16 +113,16 @@ If the first character of your program is not a digit, the program is assumed to
 
 Data within a program you wish to work with should be declared and stored as variables. Retro Rocket BASIC supports three types of scalar variable, plus array types:
 
-### Integer
+[Integer]
 Integer variables are represented by any variable without a suffix, e.g. `A` or `MYVAR`. Integer variables are 64 bit signed values.
 
-### Real
+[Real]
 Real variables are represented by a variable with the suffix `#`, e.g. `B#` or `MYVAR#`. Real variables are 64 bit double precision IEEE floating point values.
 
-### String
+[String]
 String variables are represented by a variable with the suffix `$`, e.g. `C$` or `MYVAR$`. String variables are null-terminated C style sequences of 8 bit ASCII characters.
 
-### Array
+[Array]
 Arrays of variables are represented by a variable (with a valid suffix or no suffix, as above) and suffixed further by an array *subscript*, e.g. an index into the array, zero based, and surrounded by brackets. For example to access array element 50 from an array of strings you would access it in the form `myarray$(50)`. Arrays must be allocated by the `DIM` statement, and can be dynamically extended using `REDIM`.
 
 As a special case, it is possible to initialise all elements in an array to the same value by not specifying the subscript. For example `arrayname=0` will initialised all array elements to zero and `array$="foo"` will set all elements in a string array to "foo".
@@ -138,7 +138,7 @@ As a special case, it is possible to initialise all elements in an array to the 
 
 ## Statements
 
-### Parameter types
+[Parameter types]
 In the documentation below, the following parameter types are used:
 * `statement` Another single statement, and its parameters where applicable.
 * `integer-expression` A mathematical expression or simple value that evaluates to an integer value, e.g. `7` or `A + 6`.
@@ -151,7 +151,7 @@ In the documentation below, the following parameter types are used:
 * `variable-name` Any valid variable name from the types shown above
 * `printable` A list of **one or more of all of the above choices**, separated by `,` or `;`, and optionally terminated by a `;`. If the list is not terminated by a `;` symbol, a line feed is added to the end of the output created. When separating values, a `,` causes the values to be separated by tabulation, otherwise there is no spacing between the values.
 
-#### LET
+[LET]
 ```basic
 LET variable-name = expression
 ```
@@ -160,50 +160,50 @@ variable-name = expression
 ```
 Declares a new variable. This keyword is completely optional, and a variable may be declared or modified with or without it.
 
-#### PRINT
+[PRINT]
 ```basic
 PRINT printable
 ```
 Outputs text to the screen at the current cursor position.
 
-#### IF
+[IF]
 ```basic
 IF expression THEN statement ELSE statement
 ```
 Executes statements if an expression evaluates to true
 
-#### DIM
+[DIM]
 ```basic
 DIM variable-name,integer-expression
 ```
 Declare an array of variables of size defined by the expression. The type of variables stored in the array is determined by the type of variable-name. Arrays are zero-indexed and range checked, so the lowest value you may store in an array is 0 and the highest is integer-expression - 1.
 
-#### REDIM
+[REDIM]
 ```basic
 REDIM variable-name,integer-expression
 ```
 Extend or reduce the size of an array of variables to the new size defined by the expression. If you shrink the array to a size less than it's current size, any elements between the old maximum and new maximum are permanently lost. The type of variables stored in the array is determined by the type of variable-name. Arrays are zero-indexed and range checked, so the lowest value you may store in an array is 0 and the highest is integer-expression - 1. Calling REDIM with the existing size (e.g. not changing it's capacity) is an non-op.
 
-#### PUSH
+[PUSH]
 ```basic
 PUSH variable-name,integer-expression
 ```
 Given an array named by variable-name, insert an entry which is an empty string (for string arrays) or zero (for integer and real arrays) at the position indicated by integer-expression and move all other elements down the array to make space. Note that PUSH does not extend the actual array size, the last item will therefore be pushed "off the end of the array" and lost. To actually resize the array (if you want to) call `REDIM` first.
 
 
-#### POP
+[POP]
 ```basic
 POP variable-name,integer-expression
 ```
 Given an array named by variable-name, remove the entry at the position indicated by integer-expression and move all other elements up the array to fill the space. The final element in the array is then filled with an empty string (for string arrays) or zero (for integer and real arrays) Note that POP does not reduce the actual array size. To actually resize the array (if you want to) call `REDIM` first.
 
-#### CHAIN
+[CHAIN]
 ```basic
 CHAIN string-expression
 ```
 Starts a new program, pausing the current program until the new program has finished. Any variables marked as `GLOBAL` will be passed to the child program. Once the new program has finished, the current program will continue from the line below the `CHAIN` statement.
 
-#### BACKGROUND
+[BACKGROUND]
 ```basic
 BACKGROUND integer-expression
 ```
@@ -211,7 +211,7 @@ Sets the current text background colour to the matching integer-expression. The 
 
 ![image](https://user-images.githubusercontent.com/1556794/234695104-af3fd095-a0fe-4a69-85e9-9db698466caa.png)
 
-#### FOR
+[FOR]
 ```basic
 FOR numeric-variable = numeric-expression TO numeric-expression
 NEXT 
@@ -221,7 +221,7 @@ NEXT
 ```
 Loop until the variable reaches the end condition. If the `STEP` expression evaluates to a negative value, then the variable will decrement to the lower value.
 
-#### NEXT
+[NEXT]
 ```basic
 FOR numeric-variable = numeric-expression TO numeric-expression
 NEXT 
@@ -231,37 +231,37 @@ NEXT
 ```
 Loop until the variable reaches the end condition.
 
-#### GOTO
+[GOTO]
 ```basic
 GOTO numeric-constant
 ```
 Jump to the specified line number. Only constant numeric values are supported for `GOTO`.
 
-#### GOSUB
+[GOSUB]
 ```basic
 GOSUB numeric-constant
 ```
 Jump to the specified line number, returning to the statement below the `GOSUB` when `RETURN` is encountered. Only constant numeric values are supported for `GOSUB`.
 
-#### RETURN
+[RETURN]
 ```basic
 RETURN
 ```
 Whilst in a `PROC` or `GOSUB`, this will return back to where the procedure or subroutine was called. Outside of this context, executing a `RETURN` is an error condition.
 
-#### CALL
+[CALL]
 ```basic
 CALL numeric-address
 ```
 Not currently implemented. Will call a native routine at the given memory address.
 
-#### INPUT
+[INPUT]
 ```basic
 INPUT variable
 ```
 Pause the program waiting for user input, which will be echoed to the terminal. The input will then be placed in a variable. String, integer and real variables are accepted. Invalid input (e.g. text when expecting a number) will cause the input value to be zero.
 
-#### COLOR
+[COLOR]
 ```basic
 COLOUR 14
 ```
@@ -269,56 +269,56 @@ Change the foreground colour to a VGA colour code. The default colour of the ter
 
 ![image](https://user-images.githubusercontent.com/1556794/234695075-9097ef8c-6d94-4736-ab62-bfdbc7696f0c.png)
 
-#### EVAL
+[EVAL]
 ```basic
 EVAL string-expression
 ```
 Evaluate a BASIC expression in the context of the current program. On error, `ERROR$` is set to the last error message, `ERROR` is set to `1` and the error is displayed in red on the terminal.
 
-#### CLOSE
+[CLOSE]
 ```basic
 CLOSE numeric-variable
 ```
 Close a currently open file handle and flush any pending writes.
 
-#### DEF
+[DEF]
 ```basic
 DEF FN name(variable-name,...)
 DEF PROC name(variable-name,...)
 ```
 Define a new function or procedure. The parameter list is optional. A function is ended by starting a line with an `=` symbol, to indicate the return value, whereas a procedure returns no value, and its end is indicated by the `RETURN` statement.
 
-#### PROC
+[PROC]
 ```basic
 PROCname(varaible-name,...)
 ```
 Call a procedure. The variables passed must match the type and number specified where the procedure was defined. When complete, the procedure will return to the statement after where it was called.
 
-#### FN
+[FN]
 ```basic
 FNname(varaible-name,...) (as part of an expression)
 ```
 Call a function. The variables passed, and the return type must match the type and number specified where the procedure was defined. To define a function that returns a real number, the name must end with `#`, and to return a string, the function name must end with `$`. When complete, the function will return the value into the expression where it was called.
 
-#### END
+[END]
 ```basic
 END
 ```
 End execution of the current program, returning control to whichever program started it.
 
-#### REM
+[REM]
 ```basic
 REM any-text
 ```
 Add a remark (comment) to a program. The entire line after the `REM` statement is ignored.
 
-#### GLOBAL
+[GLOBAL]
 ```basic
 GLOBAL variable-name = expression
 ```
 Declare or modify a variable, but mark it as `GLOBAL`, meaning its value is copied (not referenced) to any programs this program creates. This is used to pass command line parameters to your program by `rocketsh`.
 
-#### LOCAL
+[LOCAL]
 ```basic
 LOCAL variable-name = expression
 ```
@@ -326,19 +326,19 @@ Declare or modify a variable, but mark it as `LOCAL`, meaning its value is acces
 
 **NOTE: Any variables which are set via the parameters to a function or procedure are automatically `LOCAL`. You can read them just as any other variable, within the current scope, but must use `LOCAL` to change their value. If you set their value without `LOCAL` you will simply create a copy of the local variable in the global scope instead. Most of the time, this is not what you intended to do.**
 
-#### SOCKREAD
+[SOCKREAD]
 ```basic
 SOCKREAD integer-variable, variable
 ```
 Read data from an open TCP socket represented by the integer variable, into the second variable which may be a string, integer or real value. The scemantics of this statement operate identically to `INPUT`, as in this call blocks your program until enough data is read from the socket to satisfy a valid value.
 
-#### SOCKWRITE
+[SOCKWRITE]
 ```basic
 SOCKWRITE integer-variable, printable
 ```
 Write data to an open TCP socket represented by the integer variable, from the printable content specified by printable. The scemantics are identical to the PRINT function.
 
-#### CONNECT
+[CONNECT]
 ```basic
 CONNECT integer-variable, string-expression, integer-expression
 ```
@@ -346,61 +346,61 @@ Connect to a TCP socket. The first parameter is an integer variable (if it does 
 
 On failure to connect, the integer variable will be less than zero.
 
-#### SOCKCLOSE
+[SOCKCLOSE]
 ``basic
 SOCKCLOSE integer-variable
 ```
 Close a TCP socket. The parameter should be an integer variable containing the handle allocated by the `CONNECT` statement.
 
-#### CLS
+[CLS]
 ```basic
 CLS
 ```
 Clear the screen and home the cursor to the top left of the screen.
 
-#### GCOL
+[GCOL]
 ```basic
 GCOL integer-expression
 ```
 Change the current graphics colour. The graphics colour is represented as a 32 bit value where each 8 bit segment refers to one of alpha, red, green or blue in that order. You can use the `RGB()` function to define these values in a user friendly way from three integer values.
 
-#### LINE
+[LINE]
 ```basic
 LINE integer-expression, integer-expression, integer-expression, integer-expression
 ```
 Draw a line from the first two X,Y coordinates to the last two X,Y coordinates using the current graphics colour (`GCOL`).
 
-#### TRIANGLE
+[TRIANGLE]
 ```basic
 TRIANGLE integer-expression, integer-expression, integer-expression, integer-expression, integer-expression, integer-expression
 ```
 Draw a filled triangle between the three sets of X,Y coordinates using the current graphics colour (`GCOL`).
 
-#### RECTANGLE
+[RECTANGLE]
 ```basic
 RECTANGLE integer-expression, integer-expression, integer-expression, integer-expression
 ```
 Draw a filled horizonally aligned rectangle between the two sets of X,Y coordinates using the current graphics colour (`GCOL`).
 
-#### CIRCLE
+[CIRCLE]
 ```basic
 CIRCLE integer-expression, integer-expression, integer-expression
 ```
 Draw a filled circle with its centre at the X,Y coordinates of the first two paramters with radius of the final parameter using the current graphics colour (`GCOL`).
 
-#### POINT
+[POINT]
 ```basic
 POINT integer-expression, integer-expression
 ```
 Draw a single pixel point at thee X,Y coordinates of the two paramters using the current graphics colour (`GCOL`).
 
-#### CURSOR
+[CURSOR]
 ```basic
 CURSOR integer-expression,integer-expression
 ```
 Move the text cursor to the coordinates provided by the given integer values.
 
-#### REPEAT
+[REPEAT]
 ```basic
 REPEAT
 ...
@@ -408,7 +408,7 @@ UNTIL expression
 ```
 Repeats a block of code until the expression evaluates to true. The `REPEAT` must match up with an `UNTIL`.
 
-#### UNTIL
+[UNTIL]
 ```basic
 REPEAT
 ...
@@ -416,7 +416,7 @@ UNTIL expression
 ```
 Repeats a block of code until the expression evaluates to true. The `UNTIL` must match up with a `REPEAT`.
 
-#### WRITE
+[WRITE]
 ```basic
 WRITE integer-variable, printable
 ```
@@ -424,135 +424,135 @@ Write data to an open file represented by the integer variable, from the printab
 
 ## Builtin Functions
 
-### Integer Functions
+[Integer Functions]
 
-#### ABS
+[ABS]
 ```basic
 ABS(numeric-expression)
 ```
 Return the absolute value of a numeric expression, e.g. negative values are made positive.
 
-#### LEN
+[LEN]
 ```basic
 LEN(string-expression)
 ```
 Returns the length in ASCII characters of a string expression 
 
-#### OPENIN
+[OPENIN]
 ```BASIC
 OPENIN(string-expression)
 ```
 Opens a file for input (reading), returning an integer file handle used for `READ` and `CLOSE`.
 
-#### OPENOUT
+[OPENOUT]
 ```BASIC
 OPENOUT(string-expression)
 ```
 Opens a file for output (writing), returning an integer file handle used for `WRITE` and `CLOSE`.
 
-#### OPENUP
+[OPENUP]
 ```BASIC
 OPENUP(string-expression)
 ```
 Opens a file for input and output (reading and writing), returning an integer file handle used for `READ`, `WRITE` and `CLOSE`.
 
-#### EOF
+[EOF]
 ```basic
 EOF(integer-variable)
 ```
 Returns true if the end of the file has been reached, false if otherwise.
 
-#### READ
+[READ]
 ```basic
 READ(integer-variable)
 ```
 Returns a single byte value read from a file.
 
-#### SOCKSTATUS
+[SOCKSTATUS]
 ```basic
 SOCKSTATUS(numeric-expression)
 ```
 Returns `TRUE` if the socket which is represented by the numeric-expression is connected or `FALSE` if it is not. Note that a socket which is still connecting may return `FALSE`.
 
-#### INSTR
+[INSTR]
 ```basic
 INSTR(string-expression, string-expression)
 ```
 Returns `TRUE` if the first expression is contained in the second expression.
 
-#### ASC
+[ASC]
 ```basic
 ASC(string-expression)
 ```
 Returns the ASCII value of the first character of the string expression.
 
-#### GETNAMECOUNT
+[GETNAMECOUNT]
 ```basic
 GETNAMECOUNT(string-expression)
 ```
 Returns the number of files in the directory represented by the string expression.
 
-#### GETSIZE
+[GETSIZE]
 ```basic
 GETSIZE(string-expression, integer-expression)
 ```
 Returns the size of a file in a directory. The string expression is a directory path, and the integer expression is an index between 0 and `GETNAMECOUNT() - 1` for the same directory.
 
-#### GETPROCCOUNT
+[GETPROCCOUNT]
 ```basic
 GETPROCCOUNT
 ```
 Returns the number of running processes.
 
-#### GETPROCID
+[GETPROCID]
 ```basic
 GETPROCID(integer-expression)
 ```
 Returns the process ID for a running process, the integer expression is an index between 0 and `GETPROCCOUNT - 1`
 
-#### GETPROCPARENT
+[GETPROCPARENT]
 ```basic
 GETPROCPARENT(integer-expression)
 ```
 Returns the parent process ID for a running process, the integer expression is an index between 0 and `GETPROCCOUNT - 1`
 
-#### GETPROCCPUID
+[GETPROCCPUID]
 ```basic
 GETPROCCPUID(integer-expression)
 ```
 Returns the process CPU ID for a running process, the integer expression is an index between 0 and `GETPROCCOUNT - 1`
 
-#### RGB
+[RGB]
 ```basic
 RGB(integer-expression, integer-expression, integer-expression)
 ```
 Returns an RGB value from three integer values between 0 and 255.
 
-#### TERMWIDTH
+[TERMWIDTH]
 ```basic
 TERMWIDTH
 ```
 Returns the width of the current terminal in characters
 
-#### TERMHEIGHT
+[TERMHEIGHT]
 ```basic
 TERMHEIGHT
 ```
 Returns the height of the current terminal in characters
 
-#### CURRENTX
+[CURRENTX]
 ```basic
 CURRENTX
 ```
 Returns the current X text cursor position on the terminal in character cells
 
-#### CURRENTY
+[CURRENTY]
 ```basic
 CURRENTY
 ```
 Returns the current Y text cursor position on the terminal in character cells
 
-#### MEMORY
+[MEMORY]
 ```basic
 MEMORY
 ```
@@ -560,7 +560,7 @@ Returns the total memory, used and free, for all BASIC programs and the operatin
 
 ![image](https://user-images.githubusercontent.com/1556794/233864760-cc8f157a-af38-474d-bdb6-d0b97b818860.png)
 
-#### MEMUSED
+[MEMUSED]
 ```basic
 MEMUSED
 ```
@@ -568,53 +568,53 @@ Returns the total memory used by all BASIC programs and the operating system in 
 
 ![image](https://user-images.githubusercontent.com/1556794/233864721-82be9012-b6f4-4026-bfeb-c0afa7d97263.png)
 
-#### MEMFREE
+[MEMFREE]
 ```
 MEMFREE
 ```
 Returns the total free memory for all BASIC programs and the operating system in bytes
 
-### Real Functions
+[Real Functions]
 
-#### SIN
+[SIN]
 ```basic
 SIN(real-expression)
 ```
 Returns the sine of the provided expression
 
-#### COS
+[COS]
 ```basic
 COS(real-expression)
 ```
 Returns the cosine of the provided expression
 
-#### TAN
+[TAN]
 ```basic
 TAN(real-expression)
 ```
 Returns the tangent of the provided expression
 
-#### POW
+[POW]
 ```basic
 POW(real-expression, real-expression)
 ```
 Raises the first expression to the power of the second expression and returns the result
 
-### String Functions
+[String Functions]
 
-#### UPPER$
+[UPPER$]
 ```basic
 UPPER$(string-expression)
 ```
 Convert a string expression to upper case, using ASCII case folding rules.
 
-#### LOWER$
+[LOWER$]
 ```basic
 LOWER$(string-expression)
 ```
 Convert a string expression to lower case, using ASCII case folding rules.
 
-#### INKEY$
+[INKEY$]
 ```basic
 INKEY$
 ```
@@ -636,13 +636,13 @@ The following keys on the keyboard are designated as 'extended keys' and will re
 <tr><td>HOME</td><td>254</td></tr>
 </table>
 
-#### INSOCKET$
+[INSOCKET$]
 ```basic
 INSOCKET$(integer-expression)
 ```
 Returns the a character from the socket whos file descriptor is equal to the integer-expression. If there is no data to read, then the function returns an empty string, and if the socket has closed, the function throws an error describing the socket error which occurred.
 
-#### NETINFO$
+[NETINFO$]
 ```basic
 NETINFO$(string-expression)
 ```
@@ -654,55 +654,55 @@ Returns network confdiguration settings. The string-expression should be one of:
 
 ![image](https://user-images.githubusercontent.com/1556794/233865101-f9c39694-5a63-4163-921b-c2b5a23cb4ce.png)
 
-#### DNS$
+[DNS$]
 ```basic
 DNS$(string-expression)
 ```
 Resolves a hostname, returning the resolved version as an IP string.
 
-#### LEFT$
+[LEFT$]
 ```basic
 LEFT$(string-expression, integer-expression)
 ```
 Returns the leftmost integer-expression characters of string-expression.
 
-#### MID$
+[MID$]
 ```basic
 MID$(string-expression, integer-expression, integer-expression)
 ```
 Returns a substring of string-expression, starting at the first integer parameter offset and extending for a length of the second parameter.
 
-#### CHR$
+[CHR$]
 ```basic
 CHR$(integer-expression)
 ```
 Returns the ASCII character represented by the integer expression
 
-#### READ$
+[READ$]
 ```basic
 READ$(integer-expression)
 ```
 Read a full line from a file until the next carriage return or end of file, using the file handle specified by the integer-expression.
 
-#### GETNAME$
+[GETNAME$]
 ```basic
 GETNAME$(string-expression, integer-expression)
 ```
 Returns the file name for an entry in a directory, the integer expression is an index between 0 and `GETNAMECOUNT - 1`
 
-#### GETPROCNAME$
+[GETPROCNAME$]
 ```basic
 GETPROCNAME$(integer-expression)
 ```
 Returns the process name for a running process, the integer expression is an index between 0 and `GETPROCCOUNT - 1`
 
-#### RAMDISK$
+[RAMDISK$]
 ```basic
 RAMDISK$(string-expression)
 ```
 Create a ramdisk device with the content of a separate block device who's name is in the string-expression. Returns the name of the new block device.
 
-#### RAMDISK
+[RAMDISK]
 ```basic
 RAMDISK(integer-expression, integer-expression)
 ```
