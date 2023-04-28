@@ -4,67 +4,16 @@ The Retro Rocket operating system is built of a collection of programs running a
 
 `rocketsh` allows running of arbitrary BASIC programs, and will search initially under the `/programs` directory for programs it can run directly.
 
-Included Programs
+## Included Programs
 
 All included programs below are packaged with the operating system and can be found under the /programs directory
 
-  * [charmap](https://github.com/brainboxdotcc/retro-rocket/wiki/charmap)
-  * [delete](https://github.com/brainboxdotcc/retro-rocket/wiki/delete-full-pathname)
-  * [dir](https://github.com/brainboxdotcc/retro-rocket/wiki/dir-full-pathname)
-  * [edit](https://github.com/brainboxdotcc/retro-rocket/wiki/edit)
-  * [eval basic code](https://github.com/brainboxdotcc/retro-rocket/wiki/eval-basic-code)
-  * [fstest](https://github.com/brainboxdotcc/retro-rocket/wiki/fstest)
-  * [graphicstest](https://github.com/brainboxdotcc/retro-rocket/wiki/graphicstest)
-  * [host](https://github.com/brainboxdotcc/retro-rocket/wiki/host-hostname)
-  * [init](https://github.com/brainboxdotcc/retro-rocket/wiki/init)
-  * [ip](https://github.com/brainboxdotcc/retro-rocket/wiki/ip)
-  * [irc](https://github.com/brainboxdotcc/retro-rocket/wiki/irc)
-  * [list](https://github.com/brainboxdotcc/retro-rocket/wiki/list-full-pathname)
-  * [mkdir](https://github.com/brainboxdotcc/retro-rocket/wiki/mkdir-full-pathname)
-  * [proclist](https://github.com/brainboxdotcc/retro-rocket/wiki/proclist)
-  * [rmdir](https://github.com/brainboxdotcc/retro-rocket/wiki/rmdir-full-pathname)
-  * [rocketsh](https://github.com/brainboxdotcc/retro-rocket/wiki/rocketsh)
-  * [sine](https://github.com/brainboxdotcc/retro-rocket/wiki/sine)
-  * [socktest](https://github.com/brainboxdotcc/retro-rocket/wiki/socktest)
-  * [test](https://github.com/brainboxdotcc/retro-rocket/wiki/test)
-* [Creating BASIC programs](https://github.com/brainboxdotcc/retro-rocket/wiki/Creating-BASIC-programs)
-  * [Automatic line numbering](https://github.com/brainboxdotcc/retro-rocket/wiki/Automatic-line-numbering)
-  * [Builtin Variables](https://github.com/brainboxdotcc/retro-rocket/wiki/Builtin-Variables)
-  * [Variable Types](https://github.com/brainboxdotcc/retro-rocket/wiki/Variable-Types)
-    * [Integer](https://github.com/brainboxdotcc/retro-rocket/wiki/Integer)
-    * [String](https://github.com/brainboxdotcc/retro-rocket/wiki/String)
-    * [Real](https://github.com/brainboxdotcc/retro-rocket/wiki/Real)
-    * [Array](https://github.com/brainboxdotcc/retro-rocket/wiki/Array)
-  * [Builtin Variables](https://github.com/brainboxdotcc/retro-rocket/wiki/Builtin-Variables)
-  * [Statements](https://github.com/brainboxdotcc/retro-rocket/wiki/Statements)
-  * [Parameter types](https://github.com/brainboxdotcc/retro-rocket/wiki/Parameter-types)
-    * [BACKGROUND](https://github.com/brainboxdotcc/retro-rocket/wiki/BACKGROUND)
-    * [CALL](https://github.com/brainboxdotcc/retro-rocket/wiki/CALL)
-    * [CHAIN](https://github.com/brainboxdotcc/retro-rocket/wiki/CHAIN)
-    * [CLOSE](https://github.com/brainboxdotcc/retro-rocket/wiki/CLOSE)
-    * [COLOURCOLOR](https://github.com/brainboxdotcc/retro-rocket/wiki/COLOURCOLOR)
-    * [CONNECT](https://github.com/brainboxdotcc/retro-rocket/wiki/CONNECT)
-    * [DEF](https://github.com/brainboxdotcc/retro-rocket/wiki/DEF)
-    * [DIM](https://github.com/brainboxdotcc/retro-rocket/wiki/DIM)
-    * [END](https://github.com/brainboxdotcc/retro-rocket/wiki/END)
-    * [EVAL](https://github.com/brainboxdotcc/retro-rocket/wiki/EVAL)
-    * [FN](https://github.com/brainboxdotcc/retro-rocket/wiki/FN)
-    * [FOR](https://github.com/brainboxdotcc/retro-rocket/wiki/FOR)
-    * [GLOBAL](https://github.com/brainboxdotcc/retro-rocket/wiki/GLOBAL)
-    * [GOSUB](https://github.com/brainboxdotcc/retro-rocket/wiki/GOSUB)
-    * [GOTO](https://github.com/brainboxdotcc/retro-rocket/wiki/GOTO)
-    * [IF](https://github.com/brainboxdotcc/retro-rocket/wiki/IF)
-    * [INPUT](https://github.com/brainboxdotcc/retro-rocket/wiki/INPUT)
-    * [LET](https://github.com/brainboxdotcc/retro-rocket/wiki/LET)
-    * [LOCAL](https://github.com/brainboxdotcc/retro-rocket/wiki/LOCAL)
-    * [NEXT](https://github.com/brainboxdotcc/retro-rocket/wiki/NEXT)
-    * [POP](https://github.com/brainboxdotcc/retro-rocket/wiki/POP)
-    * [PRINT](https://github.com/brainboxdotcc/retro-rocket/wiki/PRINT)
-    * [PROC](https://github.com/brainboxdotcc/retro-rocket/wiki/PROC)
-    * [PUSH](https://github.com/brainboxdotcc/retro-rocket/wiki/PUSH)
-    * [REDIM](https://github.com/brainboxdotcc/retro-rocket/wiki/REDIM)
-    * [REM](https://github.com/brainboxdotcc/retro-rocket/wiki/REM)
-    * [RETURN](https://github.com/brainboxdotcc/retro-rocket/wiki/RETURN)
-    * [SOCKCLOSE](https://github.com/brainboxdotcc/retro-rocket/wiki/SOCKCLOSE)
-    * [SOCKREAD](https://github.com/brainboxdotcc/retro-rocket/wiki/SOCKREAD)
-    * [SOCKWRITE](https://github.com/brainboxdotcc/retro-rocket/wiki/SOCKWRITE)
+## Creating BASIC programs
+
+Programs in Retro Rocket are simialar in strucuture to a BBC BASIC program. Each line is numbered, and each number must be greater than the line number before it. It is possible to have gaps in the numbering.
+
+The program will execute moving from one line to the next, and each line must have at least one statement, and any parameters required for that statement (see the statements section of this page).
+
+Variables may be declared, of the three types listed below. For each of these variables, they may remain local to the current program or be inherited by other programs ran by the current program.
+
+For an example of programs in the operating system see the [/os/programs](https://github.com/brainboxdotcc/retro-rocket/tree/master/os/programs) directory.
