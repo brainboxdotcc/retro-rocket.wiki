@@ -7,7 +7,7 @@ The Retro Rocket operating system is built of a collection of programs running a
 ## Included Programs
 All included programs below are packaged with the operating system and can be found under the `/programs` directory.
 
-### charmap
+[charmap](charmap)
 Displays all ASCII characters between 33 and 127.
 
 ![image](https://user-images.githubusercontent.com/1556794/232543409-5ba33ff4-7a89-46cd-8328-1c8d297e7a5c.png)
