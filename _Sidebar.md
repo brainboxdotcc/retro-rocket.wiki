@@ -4,7 +4,7 @@
   * [delete](https://github.com/brainboxdotcc/retro-rocket/wiki/delete-full-pathname)
   * [dir](https://github.com/brainboxdotcc/retro-rocket/wiki/dir-full-pathname)
   * [edit](https://github.com/brainboxdotcc/retro-rocket/wiki/edit)
-  * [eval basic code](https://github.com/brainboxdotcc/retro-rocket/wiki/eval-basic-code)
+  * [eval](https://github.com/brainboxdotcc/retro-rocket/wiki/eval-basic-code)
   * [fstest](https://github.com/brainboxdotcc/retro-rocket/wiki/fstest)
   * [graphicstest](https://github.com/brainboxdotcc/retro-rocket/wiki/graphicstest)
   * [host](https://github.com/brainboxdotcc/retro-rocket/wiki/host-hostname)
