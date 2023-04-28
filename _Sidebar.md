@@ -34,7 +34,7 @@
     * [CALL](https://github.com/brainboxdotcc/retro-rocket/wiki/CALL)
     * [CHAIN](https://github.com/brainboxdotcc/retro-rocket/wiki/CHAIN)
     * [CLOSE](https://github.com/brainboxdotcc/retro-rocket/wiki/CLOSE)
-    * [COLOUR/COLOR](https://github.com/brainboxdotcc/retro-rocket/wiki/COLOURCOLOR)
+    * [COLOUR/COLOR](https://github.com/brainboxdotcc/retro-rocket/wiki/COLOUR)
     * [CONNECT](https://github.com/brainboxdotcc/retro-rocket/wiki/CONNECT)
     * [DEF](https://github.com/brainboxdotcc/retro-rocket/wiki/DEF)
     * [DIM](https://github.com/brainboxdotcc/retro-rocket/wiki/DIM)
