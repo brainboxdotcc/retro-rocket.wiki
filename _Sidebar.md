@@ -114,6 +114,7 @@
       * [NETINFO$](https://github.com/brainboxdotcc/retro-rocket/wiki/NETINFO)
       * [RAMDISK$](https://github.com/brainboxdotcc/retro-rocket/wiki/RAMDISK)
       * [READ$](https://github.com/brainboxdotcc/retro-rocket/wiki/READ)
+      * [RIGHT$](https://github.com/brainboxdotcc/retro-rocket/wiki/RIGHT)
       * [TOKENIZE$](https://github.com/brainboxdotcc/retro-rocket/wiki/TOKENIZE)
       * [UPPER$](https://github.com/brainboxdotcc/retro-rocket/wiki/UPPER)
     * [Real Functions](https://github.com/brainboxdotcc/retro-rocket/wiki/Real-Functions)
