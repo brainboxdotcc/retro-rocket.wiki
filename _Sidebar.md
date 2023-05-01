@@ -96,6 +96,7 @@
       * [OPENOUT](https://github.com/brainboxdotcc/retro-rocket/wiki/OPENOUT)
       * [OPENUP](https://github.com/brainboxdotcc/retro-rocket/wiki/OPENUP)
       * [RGB](https://github.com/brainboxdotcc/retro-rocket/wiki/RGB)
+      * [RND](https://github.com/brainboxdotcc/retro-rocket/wiki/RND)
       * [SOCKCLOSE](https://github.com/brainboxdotcc/retro-rocket/wiki/SOCKCLOSE)
       * [SOCKREAD](https://github.com/brainboxdotcc/retro-rocket/wiki/SOCKREAD)
       * [SOCKSTATUS](https://github.com/brainboxdotcc/retro-rocket/wiki/SOCKSTATUS)
