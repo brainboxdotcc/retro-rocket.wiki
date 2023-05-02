@@ -1,4 +1,10 @@
-# Using the Retro Rocket Operating System
+# Welcome to the Retro Rocket OS Wiki!
+
+Retro Rocket is an operating system powered by a custom dialect of BASIC. It supports many things that made old retro systems great, whilst also providing new facilities found on modern systems such as internet and networking, and access to modern hardware.
+
+![image](https://user-images.githubusercontent.com/1556794/235808943-791d2f85-b12a-426a-a32e-23863b2e907e.png)
+
+## Using the Retro Rocket Operating System
 
 The Retro Rocket operating system is built of a collection of programs running a dialect of BASIC called Retro Rocket BASIC. This dialect is similar to BBC BASIC. At the top level, once the kernel has mounted the boot file system (usually a CD ROM or a SATA hard drive) it will spawn an instance of `/programs/init` which contains the statements needed to get any other file systems mounted, and to start `rocketsh` which accepts user input.
 
