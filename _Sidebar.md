@@ -1,4 +1,8 @@
 * [Home](https://github.com/brainboxdotcc/retro-rocket/wiki)
+* [Builtin Commands](#)
+  * [cd](https://github.com/brainboxdotcc/retro-rocket/wiki/cd)
+  * [chdir](https://github.com/brainboxdotcc/retro-rocket/wiki/chdir)
+  * [version](https://github.com/brainboxdotcc/retro-rocket/wiki/version)
 * [Included Programs](https://github.com/brainboxdotcc/retro-rocket/wiki/Included-Programs)
   * [charmap](https://github.com/brainboxdotcc/retro-rocket/wiki/charmap)
   * [delete](https://github.com/brainboxdotcc/retro-rocket/wiki/delete-full-pathname)
