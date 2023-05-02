@@ -12,7 +12,7 @@ The Retro Rocket operating system is built of a collection of programs running a
 
 ## Included Programs
 
-All included programs below are packaged with the operating system and can be found under the `/programs` directory
+All included programs are packaged with the operating system and can be found under the `/programs` directory
 
 ## Creating BASIC programs
 
