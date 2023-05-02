@@ -1,5 +1,5 @@
 * [Home](https://github.com/brainboxdotcc/retro-rocket/wiki)
-* [Builtin Commands](#)
+* [Builtin Commands](https://github.com/brainboxdotcc/retro-rocket/wiki/builtins)
   * [cd](https://github.com/brainboxdotcc/retro-rocket/wiki/cd)
   * [chdir](https://github.com/brainboxdotcc/retro-rocket/wiki/chdir-command)
   * [version](https://github.com/brainboxdotcc/retro-rocket/wiki/version)
