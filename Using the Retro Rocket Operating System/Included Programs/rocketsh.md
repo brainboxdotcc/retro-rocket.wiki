@@ -7,10 +7,28 @@ The interactive shell used to execute commands and run programs. Launched by `in
 
 The `rocketsh` shell supports two forms of input; firstly any command you type is searched for as a program under the `/programs` directory. If it can be found it is executed.
 
-If no matching program can be found, the line is passed to [EVAL](https://github.com/brainboxdotcc/retro-rocket/wiki/EVAL) instead and any changes to the program state will be inherited by `rocketsh`, e.g. you can type
+If no matching program can be found, the line is passed to [EVAL](https://github.com/brainboxdotcc/retro-rocket/wiki/EVAL) instead and any changes to the program state will be inherited by `rocketsh`, including documented variables below.
+
+#### Shell Variables
+
+The `rocketsh` shell has several documented variables, which can be set via the command prompt. These are:
+
+##### PROMPT$
+
+Change `PROMPT$` to change the shell prompt from the default of `ROCKETSH` to the specified value. ANSI escape sequences are supported. You can use `CHR$(27)` to insert the escape chracter:
 
 ```basic
-PROMPT$=">"
+PROMPT$ = CHR$(27) + "[31mRED PROMPT" + CHR$(27) + "[37m"
 ```
 
-and this will set the shell prompt to a single `>` symbol.
+and this will set the shell prompt to dark red:
+
+![image](https://user-images.githubusercontent.com/1556794/235948821-9a866d75-a5dd-4ba2-b94e-f57f1ba308dd.png)
+
+##### PATH$
+
+The directory to search in for programs ran at the command prompt. It defaults to `/programs`.
+
+```BASIC
+PATH$ = "/harddisk/progs"
+```
