@@ -2,7 +2,7 @@
 
 Retro Rocket is an operating system powered by a custom dialect of BASIC. It supports many things that made old retro systems great, whilst also providing new facilities found on modern systems such as internet and networking, and access to modern hardware.
 
-![image](https://user-images.githubusercontent.com/1556794/235880008-091f988a-b3a3-4033-9c97-600a9e3cd6f1.png)
+![image](https://user-images.githubusercontent.com/1556794/235880146-7dd20f1f-1a86-4b56-85da-0d3ed96d2575.png))
 
 ## Using the Retro Rocket Operating System
 
