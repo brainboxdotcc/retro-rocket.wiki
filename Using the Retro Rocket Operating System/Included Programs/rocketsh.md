@@ -32,3 +32,13 @@ The directory to search in for programs ran at the command prompt. It defaults t
 ```BASIC
 PATH$ = "/harddisk/progs"
 ```
+
+##### GLOBAL LIB$
+
+The `GLOBAL` variable LIB$ is the path that programs will use to load libraries from within BASIC. It defaults to `/programs/libraries` and is set from within `/programs/init` and passed down to `rocketsh`.
+
+You must remember the `GLOBAL` prefix if you wish for this value to be inherited by BASIC programs.
+
+```BASIC
+GLOBAL LIB$ = "/harddisk/progs/lib"
+```
