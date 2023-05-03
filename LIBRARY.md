@@ -4,7 +4,7 @@
 LIBRARY string-expression
 ```
 
-Load a library into the program. A library is a set of BASIC procedures and functions (PROC/FN) in a separate file which **must not contain line numbers**.
+Load a library into the program. A library is a set of BASIC procedures and functions (PROC/FN) in a separate file which **must not contain line numbers**. Immediately after the `LIBRARY` statement, any procedures or functions in that library will be immediately available.
 
 As it is recommended that BASIC programs load libraries from the standard `GLOBAL LIB$` directory, as in the example below:
 
