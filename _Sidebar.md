@@ -129,3 +129,5 @@
       * [POW](https://github.com/brainboxdotcc/retro-rocket/wiki/POW)
       * [SIN](https://github.com/brainboxdotcc/retro-rocket/wiki/SIN)
       * [TAN](https://github.com/brainboxdotcc/retro-rocket/wiki/TAN)
+  * [System Libraries](https://github.com/brainboxdotcc/retro-rocket/wiki/System-Libraries)
+    * [ansi](https://github.com/brainboxdotcc/retro-rocket/wiki/ansi)
