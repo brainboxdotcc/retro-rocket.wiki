@@ -67,8 +67,8 @@ Check the input for new keys and insert them into the edit history. This should 
 initialise interactive line editor. You should call this once, before you call any other interactive line editor procedures or functions.
 <table>
 <tr><th>history parameter value</th><th>Meaning</th></tr>
-<tr><td>TRUE</td><td>Enable and allow use of edit history. Use PROCAddEditHistory() to add lines to the history.</td></tr>
-<tr><td>FALSE</td><td>Disable and disallow use of edit history. PROCAddEditHistory() and cursor `UP` and `DOWN` keys will be ignored.</td></tr>
+<tr><td>TRUE</td><td>Enable and allow use of edit history. Use PROCEdAddEditHistory() to add lines to the history.</td></tr>
+<tr><td>FALSE</td><td>Disable and disallow use of edit history. PROCEdAddEditHistory() and cursor `UP` and `DOWN` keys will be ignored.</td></tr>
 </table>
 
 ### PROCEdStart
