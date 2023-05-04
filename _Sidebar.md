@@ -111,6 +111,7 @@
     * [String Functions](https://github.com/brainboxdotcc/retro-rocket/wiki/String-Functions)
       * [CSD$](https://github.com/brainboxdotcc/retro-rocket/wiki/CSD)
       * [DNS$](https://github.com/brainboxdotcc/retro-rocket/wiki/DNS)
+      * [FILETYPE$](https://github.com/brainboxdotcc/retro-rocket/wiki/FILETYPE)
       * [GETNAME$](https://github.com/brainboxdotcc/retro-rocket/wiki/GETNAME)
       * [GETPROCNAME$](https://github.com/brainboxdotcc/retro-rocket/wiki/GETPROCNAME)
       * [INKEY$](https://github.com/brainboxdotcc/retro-rocket/wiki/INKEY)
