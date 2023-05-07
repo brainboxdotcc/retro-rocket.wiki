@@ -79,6 +79,7 @@
     * [TRIANGLE](https://github.com/brainboxdotcc/retro-rocket/wiki/TRIANGLE)
     * [UNTIL](https://github.com/brainboxdotcc/retro-rocket/wiki/UNTIL)
     * [WRITE](https://github.com/brainboxdotcc/retro-rocket/wiki/WRITE)
+    * [YIELD](https://github.com/brainboxdotcc/retro-rocket/wiki/YIELD)
   * [Builtin Functions](https://github.com/brainboxdotcc/retro-rocket/wiki/Builtin-Functions)
     * [Integer Functions](https://github.com/brainboxdotcc/retro-rocket/wiki/Integer-Functions)
       * [ABS](https://github.com/brainboxdotcc/retro-rocket/wiki/ABS)
