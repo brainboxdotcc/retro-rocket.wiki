@@ -1,5 +1,3 @@
-## Variable Naming
-
 Variables in Retro Rocket BASIC must follow the following rules:
 
 1. Variables **must start with an alphabetic character or an underscore**, e.g. `A`-`Z`, `a`-`z` or `_`.
