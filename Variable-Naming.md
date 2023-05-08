@@ -6,8 +6,7 @@ Variables in Retro Rocket BASIC must follow the following rules:
 4. Variable names have a **maximum length of 60 characters**. This does not include any array indexes and is to help aid readability.
 5. Variable names **may be suffixed with a single `$` to denote a string variable, or a single `#` to denote a real variable** (floating point). These symbols are not permitted anywhere else in the variable name.
 6. Variable names are **CaSe SeNsItIvE**.
-7. Array variables can be suffixed with the array index you wish to address, immediately following the complete variable name and enclosed in parenthesis, e.g. `my_array$(3)`
-8. Variable names **cannot start with a keyword or built in function name**
+7. Variable names **cannot start with a keyword or built in function name**
 
 In summary, the following regular expression could be considered to match all valid Retro Rocket BASIC variables:
 ```
