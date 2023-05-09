@@ -6,7 +6,7 @@ It is possible to not specify the numbers for lines in your program, if you omit
 
 The program will execute moving from one line to the next, and each line must have at least one statement, and any parameters required for that statement (see the statements section of this page).
 
-Variables may be declared, of the three types listed below. For each of these variables, they may remain local to the current program or be inherited by other programs ran by the current program.
+Variables may be declared, of the four types listed in the section on [variable types](https://github.com/brainboxdotcc/retro-rocket/wiki/Variable-Types). For each of these variables, they may remain local to the current program or be inherited by other programs ran by the current program.
 
 For an example of programs in the operating system see the [/os/programs](https://github.com/brainboxdotcc/retro-rocket/tree/master/os/programs) directory.
 
