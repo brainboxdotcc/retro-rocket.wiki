@@ -18,5 +18,5 @@ If programs which are line-numbered load a library, the library will be auto-num
 
 It is recommended to place `LIBRARY` statements at or near the start of your program as loading a library is a somewhat expensive operation.
 
-| When a library is loaded, Retro Rocket will look for a function with the same name as the filename of the library, and call it if it exists. This "constructor" function can be used to transparently initialise the state of the library when it is loaded. |
+| When a library is loaded, Retro Rocket will look for a PROC with the same name as the filename of the library, and call it if it exists. This "constructor" procedure can be used to transparently initialise the state of the library when it is loaded. |
 |----------|
