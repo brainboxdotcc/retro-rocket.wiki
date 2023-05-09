@@ -89,7 +89,7 @@
       * [ABS](https://github.com/brainboxdotcc/retro-rocket/wiki/ABS)
       * [ASC](https://github.com/brainboxdotcc/retro-rocket/wiki/ASC)
       * [CHR](https://github.com/brainboxdotcc/retro-rocket/wiki/CHR)
-      * [CPUID](https://github.com/brainboxdotcc/retro-rocket/wiki/CPUID)
+      * [CPUID](https://github.com/brainboxdotcc/retro-rocket/wiki/CPUID-Function)
       * [CURRENTX](https://github.com/brainboxdotcc/retro-rocket/wiki/CURRENTX)
       * [CURRENTY](https://github.com/brainboxdotcc/retro-rocket/wiki/CURRENTY)
       * [EOF](https://github.com/brainboxdotcc/retro-rocket/wiki/EOF)
