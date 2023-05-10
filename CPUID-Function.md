@@ -1,8 +1,8 @@
 #### CPUID
 ```basic
-CPUID(integer-expression, integer-expression)
+CPUID(integer-expression, integer-expression, integer-expression)
 ```
-Returns the register value from CPUID. The three parameters are the leaf, subleaf and register value:
+Returns the register value from CPUID. The three parameters are, in order: leaf, subleaf and register value from the table below:
 
 | Value | Register |
 |-------|----------|
@@ -10,3 +10,5 @@ Returns the register value from CPUID. The three parameters are the leaf, sublea
 | 1     | EBX      |
 | 2     | ECX      |
 | 3     | EDX      |
+
+Register values outside of this range will throw an error.
