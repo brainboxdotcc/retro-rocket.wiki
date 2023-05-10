@@ -12,3 +12,5 @@ Returns the register value from CPUID. The three parameters are, in order: leaf,
 | 3     | EDX      |
 
 Register values outside of this range will throw an error.
+
+For full details of all possible return values from this function see the [cpuid](../cpuid) command.
