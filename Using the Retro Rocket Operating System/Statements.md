@@ -1,5 +1,3 @@
-## Statements
-
 In Retro Rocket BASIC, **statements** (also called **keywords**) are the core commands that tell the interpreter what to do. A statement typically performs an action, such as printing text, looping over values, drawing graphics, or controlling program flow.
 
 Statements are not functions. They do not return values, but instead act as commands executed by the interpreter. For example, `PRINT` displays text, `FOR ... NEXT` runs a loop, and `IF ... THEN ... ELSE` makes decisions based on conditions.
