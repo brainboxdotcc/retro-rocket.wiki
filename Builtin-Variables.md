@@ -18,6 +18,12 @@ The following variables are pre-defined by Retro Rocket BASIC and cannot be reas
 
 * **`GRAPHICS_HEIGHT`** – An integer containing the height of the graphics screen
 
+* **`GRAPHICS_CENTRE_X`** – An integer containing the X coordinate of the centre of the graphics screen.
+  Also accessible via the American English spelling `GRAPHICS_CENTER_X`.
+
+* **`GRAPHICS_CENTRE_Y`** – An integer containing the Y coordinate of the centre of the graphics screen.
+  Also accessible via the American English spelling `GRAPHICS_CENTER_Y`.
+
 * **`PI#`** – A real constant for π (`3.141592653589793238`).  
   Useful for trigonometric or geometric calculations.
 
