@@ -48,6 +48,7 @@
     * [COLOUR/COLOR](https://github.com/brainboxdotcc/retro-rocket/wiki/COLOUR)
     * [CONNECT](https://github.com/brainboxdotcc/retro-rocket/wiki/CONNECT)
     * [CURSOR](https://github.com/brainboxdotcc/retro-rocket/wiki/CURSOR)
+    * [DATA](https://github.com/brainboxdotcc/retro-rocket/wiki/DATA)
     * [DEF](https://github.com/brainboxdotcc/retro-rocket/wiki/DEF)
     * [DIM](https://github.com/brainboxdotcc/retro-rocket/wiki/DIM)
     * [ELSE](https://github.com/brainboxdotcc/retro-rocket/wiki/ELSE)
