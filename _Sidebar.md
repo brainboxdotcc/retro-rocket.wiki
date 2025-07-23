@@ -29,7 +29,7 @@
   * [socktest](https://github.com/brainboxdotcc/retro-rocket/wiki/socktest)
   * [test](https://github.com/brainboxdotcc/retro-rocket/wiki/test)
   * [textcolours](https://github.com/brainboxdotcc/retro-rocket/wiki/textcolours)
-  * [triangle](https://github.com/brainboxdotcc/retro-rocket/wiki/triangle)
+  * [triangle](https://github.com/brainboxdotcc/retro-rocket/wiki/triangle-program)
 * [Creating BASIC programs](https://github.com/brainboxdotcc/retro-rocket/wiki/Creating-BASIC-programs)
   * [Automatic line numbering](https://github.com/brainboxdotcc/retro-rocket/wiki/Automatic-line-numbering)
   * [Variable Naming](https://github.com/brainboxdotcc/retro-rocket/wiki/Variable-Naming)
