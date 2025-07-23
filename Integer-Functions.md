@@ -4,7 +4,7 @@ Integer functions in Retro Rocket BASIC provide operations that work with whole 
 
 Unlike real functions, which return floating-point values, integer functions always return an `INT` type. Functions like `SGN` (sign) and `INT` (truncate real to int) ensure **compatibility with BBC BASIC** while extending functionality for modern tasks.  
 
-### Available Integer Functions
+#### Available Integer Functions
 
 * [ABS](https://github.com/brainboxdotcc/retro-rocket/wiki/ABS)
 * [ASC](https://github.com/brainboxdotcc/retro-rocket/wiki/ASC)
