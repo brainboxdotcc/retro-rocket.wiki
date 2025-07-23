@@ -132,6 +132,8 @@
       * [TERMHEIGHT](https://github.com/brainboxdotcc/retro-rocket/wiki/TERMHEIGHT)
       * [TERMWIDTH](https://github.com/brainboxdotcc/retro-rocket/wiki/TERMWIDTH)
       * [VAL](https://github.com/brainboxdotcc/retro-rocket/wiki/VAL)
+      * [SGN](https://github.com/brainboxdotcc/retro-rocket/wiki/SGN)
+      * [INT](https://github.com/brainboxdotcc/retro-rocket/wiki/INT)
     * [String Functions](https://github.com/brainboxdotcc/retro-rocket/wiki/String-Functions)
       * [BOOL$](https://github.com/brainboxdotcc/retro-rocket/wiki/BOOL)
       * [CPUGETBRAND$](https://github.com/brainboxdotcc/retro-rocket/wiki/CPUGETBRAND)
