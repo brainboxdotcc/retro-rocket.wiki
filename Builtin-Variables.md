@@ -14,7 +14,14 @@ The following variables are pre-defined by Retro Rocket BASIC and cannot be reas
 
 * **`PROGRAM$`** – A string containing the fully qualified path of the current program.
 
+* **`GRAPHICS_WIDTH`** – An integer containing the width of the graphics screen
+
+* **`GRAPHICS_HEIGHT`** – An integer containing the height of the graphics screen
+
 * **`PI#`** – A real constant for π (`3.141592653589793238`).  
+  Useful for trigonometric or geometric calculations.
+
+* **`E#`** – A real constant for e (`2.7182818284590451`).  
   Useful for trigonometric or geometric calculations.
 
 ### TRUE and FALSE
