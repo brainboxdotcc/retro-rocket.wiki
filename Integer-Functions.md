@@ -1,7 +1,5 @@
 ### Integer Functions
 
-## Integer Functions
-
 Integer functions in Retro Rocket BASIC provide operations that work with whole numbers. They include classic numeric utilities like `ABS`, `LEN`, `ASC`, and `VAL`, as well as **modern system-specific features** for querying memory usage, process information, keyboard state, and sockets.  
 
 Unlike real functions, which return floating-point values, integer functions always return an `INT` type. Functions like `SGN` (sign) and `INT` (truncate real to int) ensure **compatibility with BBC BASIC** while extending functionality for modern tasks.  
