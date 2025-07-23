@@ -6,6 +6,7 @@ Many statements form the structure of BASIC programs, defining how code is execu
 
 This section of the wiki lists all supported statements in Retro Rocket BASIC, along with their syntax and usage.  
 
+* [AUTOFLIP](https://github.com/brainboxdotcc/retro-rocket/wiki/AUTOFLIP)
 * [BACKGROUND](https://github.com/brainboxdotcc/retro-rocket/wiki/BACKGROUND)
 * [CALL](https://github.com/brainboxdotcc/retro-rocket/wiki/CALL)
 * [CHAIN](https://github.com/brainboxdotcc/retro-rocket/wiki/CHAIN)
@@ -24,6 +25,7 @@ This section of the wiki lists all supported statements in Retro Rocket BASIC, a
 * [END](https://github.com/brainboxdotcc/retro-rocket/wiki/END)
 * [ENDIF](https://github.com/brainboxdotcc/retro-rocket/wiki/ENDIF)
 * [EVAL](https://github.com/brainboxdotcc/retro-rocket/wiki/EVAL)
+* [FLIP](https://github.com/brainboxdotcc/retro-rocket/wiki/FLIP)
 * [FN](https://github.com/brainboxdotcc/retro-rocket/wiki/FN)
 * [FOR](https://github.com/brainboxdotcc/retro-rocket/wiki/FOR)
 * [GCOL](https://github.com/brainboxdotcc/retro-rocket/wiki/GCOL)
