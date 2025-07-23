@@ -2,17 +2,23 @@
 
 Real (floating point) functions in Retro Rocket BASIC provide mathematical operations on non-integer values. These functions return a REAL type, which supports decimal precision and is suitable for geometry, graphics, scientific calculations, and other tasks requiring fractional values.
 
-The functions below cover trigonometric operations (e.g., `SIN`, `COS`, `TAN`), power and root calculations (`POW`, `SQRT`), rounding and modulus operations (`CEIL`, `ROUND`, `FMOD`), and conversions between string and real values (`REALVAL`, `GETVARR`). Functions like `ATAN` and `ATAN2` are useful for determining angles based on coordinates or ratios.
+The list below includes trigonometric operations, power and root calculations, logarithmic and exponential functions, rounding and modulus operations, and utilities for converting between degrees and radians.
 
-* [COS](https://github.com/brainboxdotcc/retro-rocket/wiki/COS)
-* [GETVARR](https://github.com/brainboxdotcc/retro-rocket/wiki/GETVARR)
-* [POW](https://github.com/brainboxdotcc/retro-rocket/wiki/POW)
-* [REALVAL](https://github.com/brainboxdotcc/retro-rocket/wiki/REALVAL)
-* [SIN](https://github.com/brainboxdotcc/retro-rocket/wiki/SIN)
-* [TAN](https://github.com/brainboxdotcc/retro-rocket/wiki/TAN)
-* [SQRT](https://github.com/brainboxdotcc/retro-rocket/wiki/SQRT)
+* [ACS](https://github.com/brainboxdotcc/retro-rocket/wiki/ACS)
+* [ASN](https://github.com/brainboxdotcc/retro-rocket/wiki/ASN)
 * [ATAN](https://github.com/brainboxdotcc/retro-rocket/wiki/ATAN)
 * [ATAN2](https://github.com/brainboxdotcc/retro-rocket/wiki/ATAN2)
 * [CEIL](https://github.com/brainboxdotcc/retro-rocket/wiki/CEIL)
-* [ROUND](https://github.com/brainboxdotcc/retro-rocket/wiki/ROUND)
+* [COS](https://github.com/brainboxdotcc/retro-rocket/wiki/COS)
+* [DEG](https://github.com/brainboxdotcc/retro-rocket/wiki/DEG)
+* [EXP](https://github.com/brainboxdotcc/retro-rocket/wiki/EXP)
 * [FMOD](https://github.com/brainboxdotcc/retro-rocket/wiki/FMOD)
+* [GETVARR](https://github.com/brainboxdotcc/retro-rocket/wiki/GETVARR)
+* [LOG](https://github.com/brainboxdotcc/retro-rocket/wiki/LOG)
+* [POW](https://github.com/brainboxdotcc/retro-rocket/wiki/POW)
+* [RAD](https://github.com/brainboxdotcc/retro-rocket/wiki/RAD)
+* [REALVAL](https://github.com/brainboxdotcc/retro-rocket/wiki/REALVAL)
+* [ROUND](https://github.com/brainboxdotcc/retro-rocket/wiki/ROUND)
+* [SIN](https://github.com/brainboxdotcc/retro-rocket/wiki/SIN)
+* [SQRT](https://github.com/brainboxdotcc/retro-rocket/wiki/SQRT) (aka `SQR`)
+* [TAN](https://github.com/brainboxdotcc/retro-rocket/wiki/TAN)
