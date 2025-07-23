@@ -78,6 +78,8 @@
     * [REDIM](https://github.com/brainboxdotcc/retro-rocket/wiki/REDIM)
     * [REM](https://github.com/brainboxdotcc/retro-rocket/wiki/REM)
     * [REPEAT](https://github.com/brainboxdotcc/retro-rocket/wiki/REPEAT)
+    * [RESTORE](https://github.com/brainboxdotcc/retro-rocket/wiki/RESTORE)
+    * [RETPROC](https://github.com/brainboxdotcc/retro-rocket/wiki/RETPROC)
     * [RETURN](https://github.com/brainboxdotcc/retro-rocket/wiki/RETURN)
     * [SETVARI](https://github.com/brainboxdotcc/retro-rocket/wiki/SETVARI)
     * [SETVARR](https://github.com/brainboxdotcc/retro-rocket/wiki/SETVARR)
