@@ -60,6 +60,7 @@
     * [END](https://github.com/brainboxdotcc/retro-rocket/wiki/END)
     * [ENDIF](https://github.com/brainboxdotcc/retro-rocket/wiki/ENDIF)
     * [EVAL](https://github.com/brainboxdotcc/retro-rocket/wiki/EVAL)
+    * [FLIP](https://github.com/brainboxdotcc/retro-rocket/wiki/FLIP)
     * [FN](https://github.com/brainboxdotcc/retro-rocket/wiki/FN)
     * [FOR](https://github.com/brainboxdotcc/retro-rocket/wiki/FOR)
     * [GCOL](https://github.com/brainboxdotcc/retro-rocket/wiki/GCOL)
