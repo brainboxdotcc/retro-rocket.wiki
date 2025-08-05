@@ -128,6 +128,8 @@
       * [LEN](https://github.com/brainboxdotcc/retro-rocket/wiki/LEN)
       * [MEMFREE](https://github.com/brainboxdotcc/retro-rocket/wiki/MEMFREE)
       * [MEMORY](https://github.com/brainboxdotcc/retro-rocket/wiki/MEMORY)
+      * [MEMPEAK](https://github.com/brainboxdotcc/retro-rocket/wiki/MEMPEAK)
+      * [MEMPROGRAM](https://github.com/brainboxdotcc/retro-rocket/wiki/MEMPROGRAM)
       * [MEMUSED](https://github.com/brainboxdotcc/retro-rocket/wiki/MEMUSED)
       * [OCTVAL](https://github.com/brainboxdotcc/retro-rocket/wiki/OCTVAL)
       * [OPENIN](https://github.com/brainboxdotcc/retro-rocket/wiki/OPENIN)
