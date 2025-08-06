@@ -1,6 +1,6 @@
-#### GETPROCSTATE
+#### GETPROCSTATE$
 ```basic
-GETPROCSTATE(integer-expression)
+GETPROCSTATE$(integer-expression)
 ```
 Returns the process state for a running process, the integer expression is an index between 0 and `GETPROCCOUNT - 1`
 
