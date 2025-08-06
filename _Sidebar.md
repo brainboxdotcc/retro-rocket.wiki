@@ -69,6 +69,7 @@
     * [GOTO](https://github.com/brainboxdotcc/retro-rocket/wiki/GOTO)
     * [IF](https://github.com/brainboxdotcc/retro-rocket/wiki/IF)
     * [INPUT](https://github.com/brainboxdotcc/retro-rocket/wiki/INPUT)
+    * [KEYMAP](https://github.com/brainboxdotcc/retro-rocket/wiki/KEYMAP)
     * [KGET](https://github.com/brainboxdotcc/retro-rocket/wiki/KGET)
     * [LET](https://github.com/brainboxdotcc/retro-rocket/wiki/LET)
     * [LIBRARY](https://github.com/brainboxdotcc/retro-rocket/wiki/LIBRARY)
