@@ -92,6 +92,7 @@
     * [RETPROC](https://github.com/brainboxdotcc/retro-rocket/wiki/RETPROC)
     * [RETURN](https://github.com/brainboxdotcc/retro-rocket/wiki/RETURN)
     * [RMDIR](https://github.com/brainboxdotcc/retro-rocket/wiki/RMDIR)
+    * [SETTIMEZONE](https://github.com/brainboxdotcc/retro-rocket/wiki/SETTIMEZONE)
     * [SETVARI](https://github.com/brainboxdotcc/retro-rocket/wiki/SETVARI)
     * [SETVARR](https://github.com/brainboxdotcc/retro-rocket/wiki/SETVARR)
     * [SETVARS](https://github.com/brainboxdotcc/retro-rocket/wiki/SETVARS)
