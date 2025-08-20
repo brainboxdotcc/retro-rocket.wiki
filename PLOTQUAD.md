@@ -40,3 +40,6 @@ PLOTQUAD s, 60,180, 260,180, 220,120, 100,110
 REM Diamond / 45° rotation
 PLOTQUAD s, 160,60, 260,140, 160,220, 60,140
 ```
+
+<img width="561" height="238" alt="image" src="https://github.com/user-attachments/assets/d6ae6888-46db-42ee-be95-d96c888dc1b5" />
+
