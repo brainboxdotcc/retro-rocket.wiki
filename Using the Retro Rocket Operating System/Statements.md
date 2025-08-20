@@ -43,6 +43,7 @@ This section of the wiki lists all supported statements in Retro Rocket BASIC, a
 * [MOUNT](https://github.com/brainboxdotcc/retro-rocket/wiki/MOUNT)
 * [NEXT](https://github.com/brainboxdotcc/retro-rocket/wiki/NEXT)
 * [PLOT](https://github.com/brainboxdotcc/retro-rocket/wiki/PLOT)
+* [PLOTQUAD](https://github.com/brainboxdotcc/retro-rocket/wiki/PLOTQUAD)
 * [POINT](https://github.com/brainboxdotcc/retro-rocket/wiki/POINT)
 * [POP](https://github.com/brainboxdotcc/retro-rocket/wiki/POP)
 * [PRINT](https://github.com/brainboxdotcc/retro-rocket/wiki/PRINT)
