@@ -1,6 +1,6 @@
 #### PLOTQUAD
 ```basic
-PLOTQUAD handle-expression, x0, y0, x1, y1, x2, y2, x3, y3
+PLOTQUAD variable, x0, y0, x1, y1, x2, y2, x3, y3
 ````
 
 Map a previously loaded sprite (handle from [SPRITELOAD](/brainboxdotcc/retro-rocket/wiki/SPRITELOAD)) onto the quadrilateral defined by four X,Y coordinate pairs. The sprite’s full image is used.
@@ -8,15 +8,15 @@ Map a previously loaded sprite (handle from [SPRITELOAD](/brainboxdotcc/retro-ro
 **Key behaviour**
 
 * **Perspective-correct**: the mapping uses a projective transform (homography), so foreshortening looks natural (it is *not* a simple affine stretch). This lets you “lay” a sprite onto slanted floors, walls, etc.
-* **Convex quads**: the four points should form a convex shape. Self-intersecting (“bow-tie”) or zero-area quads have undefined results.
+* **Convex quads**: the four points should form a convex shape. Self-intersecting ("bow-tie") or zero-area quads have undefined results.
 * **Winding-agnostic**: points may be clockwise or anti-clockwise; order does not matter as long as the quad is convex.
 * **Transparency**: matches `PLOT`. Only fully opaque source pixels are drawn; semi-transparent pixels are treated as transparent (no alpha blending).
 * **Clipping**: points may be off-screen; only visible pixels are drawn.
 
 **Parameters**
 
-* `handle-expression` — Sprite handle returned by `SPRITELOAD`.
-* `x0, y0, x1, y1, x2, y2, x3, y3` — Screen coordinates (integer expressions) of the quad’s corners.
+* `variable` - Variable containing a sprite handle returned by `SPRITELOAD`.
+* `x0, y0, x1, y1, x2, y2, x3, y3` - Screen coordinates (integer expressions) of the quad's corners.
 
 **Performance notes**
 
