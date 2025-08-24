@@ -50,6 +50,7 @@
     * [CLS](https://github.com/brainboxdotcc/retro-rocket/wiki/CLS)
     * [COLOUR/COLOR](https://github.com/brainboxdotcc/retro-rocket/wiki/COLOUR)
     * [CONNECT](https://github.com/brainboxdotcc/retro-rocket/wiki/CONNECT)
+    * [CONTINUE](https://github.com/brainboxdotcc/retro-rocket/wiki/CONTINUE)
     * [CURSOR](https://github.com/brainboxdotcc/retro-rocket/wiki/CURSOR)
     * [DATA](https://github.com/brainboxdotcc/retro-rocket/wiki/DATA)
     * [DEF](https://github.com/brainboxdotcc/retro-rocket/wiki/DEF)
