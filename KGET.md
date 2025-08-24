@@ -10,4 +10,10 @@ Wait for a single keypress from the user, without echoing it to the terminal. Th
 
 Unlike `INKEY$`, `KGET` will block execution until a key is pressed, and is ideal for programs that do not need to poll multiple input sources.
 
-Note: If you're writing a program that must respond to both keyboard and other input (e.g. network), `INKEY$` remains the preferred choice.
+> [!TIP]
+> Press `CTRL+ESC` at any time to cancel waiting for input.
+> Without an error handler, the program terminates.
+> With an `ON ERROR` handler, control passes there instead.
+
+> [!NOTE]
+> If you're writing a program that must respond to both keyboard and other input (e.g. network), `INKEY$` remains the preferred choice.
