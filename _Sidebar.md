@@ -33,7 +33,6 @@
 * [Creating BASIC programs](https://github.com/brainboxdotcc/retro-rocket/wiki/Creating-BASIC-programs)
   * [Automatic line numbering](https://github.com/brainboxdotcc/retro-rocket/wiki/Automatic-line-numbering)
   * [Variable Naming](https://github.com/brainboxdotcc/retro-rocket/wiki/Variable-Naming)
-  * [Builtin Variables](https://github.com/brainboxdotcc/retro-rocket/wiki/Builtin-Variables)
   * [Variable Types](https://github.com/brainboxdotcc/retro-rocket/wiki/Variable-Types)
     * [Integer](https://github.com/brainboxdotcc/retro-rocket/wiki/Integer)
     * [String](https://github.com/brainboxdotcc/retro-rocket/wiki/String)
