@@ -10,6 +10,12 @@ The following variables are pre-defined by Retro Rocket BASIC and cannot be reas
 
 * **`PID`** – Contains the process ID (integer) of the current process.
 
+* **`ERR`** – True only while in an error handler or after an error in an `EVAL`.
+
+* **`ERRLINE`** – Contains the line an error last occurred on while in error handler or after an error in an `EVAL`.
+
+* **`ERR$`** – Contains the error message which last occurred while in error handler or after an error in an `EVAL`.
+
 * **`ARG$`** – A string containing the command line arguments passed to the current process.
 
 * **`PROGRAM$`** – A string containing the fully qualified path of the current program.
