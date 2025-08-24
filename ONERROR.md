@@ -25,7 +25,7 @@ NEXT
 END
 
 DEF PROCdead
-PRINT "No brown bread here, but there was on line "; ERRLINE
-ON ERROR PROCdead
+    PRINT "No brown bread here, but there was on line "; ERRLINE
+    ON ERROR PROCdead
 ENDPROC
 ```
