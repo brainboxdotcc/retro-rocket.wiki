@@ -21,6 +21,10 @@ The `rocketsh` shell supports two forms of input; firstly any command you type i
 
 If no matching program can be found, the line is passed to [EVAL](https://github.com/brainboxdotcc/retro-rocket/wiki/EVAL) instead and any changes to the program state will be inherited by `rocketsh`, including documented variables below.
 
+#### Stopping running programs
+
+Any running program may be stopped by pressing CTRL+ESC at any time. This will raise an error in the program and if it does not trap the error, it will be ended. Errors of this nature in `rocketsh` are gracefully handled, and will end entry of the current command line.
+
 #### Shell Variables
 
 The `rocketsh` shell has several documented variables, which can be set via the command prompt. These are:
