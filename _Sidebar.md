@@ -100,6 +100,7 @@
     * [SETVARI](https://github.com/brainboxdotcc/retro-rocket/wiki/SETVARI)
     * [SETVARR](https://github.com/brainboxdotcc/retro-rocket/wiki/SETVARR)
     * [SETVARS](https://github.com/brainboxdotcc/retro-rocket/wiki/SETVARS)
+    * [SLEEP](https://github.com/brainboxdotcc/retro-rocket/wiki/SLEEP)
     * [SPRITELOAD](https://github.com/brainboxdotcc/retro-rocket/wiki/SPRITELOAD)
     * [SPRITEFREE](https://github.com/brainboxdotcc/retro-rocket/wiki/SPRITEFREE)
     * [SOCKCLOSE](https://github.com/brainboxdotcc/retro-rocket/wiki/SOCKCLOSE)
