@@ -20,7 +20,7 @@ PROCgreet
 
 ---
 
-##### Example: early exit (no `:` separators)
+##### Example: conditional early return
 
 ```basic
 DEF PROCprint_if_positive(N)
