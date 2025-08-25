@@ -38,6 +38,6 @@ CHDIR "assets"
 ---
 
 ### See also
-- [`CHDIR`](https://github.com/brainboxdotcc/retro-rocket/wiki/CHDIR) — change current directory
-- [`RMDIR`](https://github.com/brainboxdotcc/retro-rocket/wiki/RMDIR) — remove a directory
-- [`DELETE`](https://github.com/brainboxdotcc/retro-rocket/wiki/DELETE) — delete a file
+- [`CHDIR`](https://github.com/brainboxdotcc/retro-rocket/wiki/CHDIR) - change current directory
+- [`RMDIR`](https://github.com/brainboxdotcc/retro-rocket/wiki/RMDIR) - remove a directory
+- [`DELETE`](https://github.com/brainboxdotcc/retro-rocket/wiki/DELETE) - delete a file
