@@ -1,34 +1,50 @@
 #### PLOTQUAD
 ```basic
-PLOTQUAD variable, x0, y0, x1, y1, x2, y2, x3, y3
-````
+PLOTQUAD integer-variable, x0, y0, x1, y1, x2, y2, x3, y3
+```
 
-Map a previously loaded sprite (handle from [SPRITELOAD](/brainboxdotcc/retro-rocket/wiki/SPRITELOAD)) onto the quadrilateral defined by four X,Y coordinate pairs. The sprite’s full image is used.
+Maps a previously loaded **sprite** onto the **quadrilateral** defined by four X,Y coordinate pairs.  
+The first parameter must be an **integer variable** containing the sprite handle returned by [`SPRITELOAD`](https://github.com/brainboxdotcc/retro-rocket/wiki/SPRITELOAD).  
+The sprite’s full image is used, positioned by its four destination corners.
 
-**Key behaviour**
+![example](https://github.com/user-attachments/assets/d6ae6888-46db-42ee-be95-d96c888dc1b5)
 
-* **Perspective-correct**: the mapping uses a projective transform (homography), so foreshortening looks natural (it is *not* a simple affine stretch). This lets you “lay” a sprite onto slanted floors, walls, etc.
-* **Convex quads**: the four points should form a convex shape. Self-intersecting ("bow-tie") or zero-area quads have undefined results.
-* **Winding-agnostic**: points may be clockwise or anti-clockwise; order does not matter as long as the quad is convex.
-* **Transparency**: matches `PLOT`. Only fully opaque source pixels are drawn; semi-transparent pixels are treated as transparent (no alpha blending).
-* **Clipping**: points may be off-screen; only visible pixels are drawn.
+---
 
-**Parameters**
+### Key behaviour
 
-* `variable` - Variable containing a sprite handle returned by `SPRITELOAD`.
-* `x0, y0, x1, y1, x2, y2, x3, y3` - Screen coordinates (integer expressions) of the quad's corners.
+- **Projective mapping**: uses a perspective-correct transform (homography), not a simple affine stretch.
+- **Convex quads** only: self-intersecting or zero-area quads have undefined results.
+- **Point order**: clockwise or anticlockwise is accepted as long as the quad is convex.
+- **Clipping**: points may be off-screen; only visible pixels are drawn.
+- **Sprite handle**: the first argument must be an **integer variable** holding a valid handle from `SPRITELOAD`.
 
-**Performance notes**
+> [!NOTE]
+> Transparency semantics match `PLOT`. There is no alpha blending.
 
-* Cost is roughly proportional to the quad’s screen area. It is naturally slower than `PLOT`.
-* For animations, clear only the region you drew last frame (e.g. with a small `RECTANGLE`) rather than calling `CLS`, especially at high resolutions.
-* There is no Z-buffer. If you draw overlapping quads, the last one wins; sort your quads back-to-front if you need correct layering.
+---
 
-**Sampling**
+### Parameters
 
-* Nearest-neighbour sampling is used. Large upscales will look blocky; consider higher-resolution sprites if you need crisper results.
+- `integer-variable` — variable containing a sprite handle from `SPRITELOAD`.
+- `x0, y0, x1, y1, x2, y2, x3, y3` — integer expressions for the quad’s four destination corners in screen pixels.
 
-**Examples**
+---
+
+### Performance notes
+
+- Cost is roughly proportional to the quad’s **screen area** and is naturally slower than `PLOT`.
+- There is **no Z-buffer**. When drawing overlapping quads in one frame, the **last drawn** appears on top.
+
+---
+
+### Sampling
+
+- Uses **nearest-neighbour** sampling. Large upscales will look blocky; use higher-resolution sprites if you need crisper results.
+
+---
+
+### Examples
 
 ```basic
 REM Upright billboard
@@ -37,9 +53,13 @@ PLOTQUAD s, 100,60, 220,60, 220,220, 100,220
 REM Foreshortened floor tile
 PLOTQUAD s, 60,180, 260,180, 220,120, 100,110
 
-REM Diamond / 45° rotation
+REM Diamond / 45 degree rotation
 PLOTQUAD s, 160,60, 260,140, 160,220, 60,140
 ```
 
-<img width="561" height="238" alt="image" src="https://github.com/user-attachments/assets/d6ae6888-46db-42ee-be95-d96c888dc1b5" />
+---
 
+**See also:**  
+[`SPRITELOAD`](https://github.com/brainboxdotcc/retro-rocket/wiki/SPRITELOAD) ·
+[`PLOT`](https://github.com/brainboxdotcc/retro-rocket/wiki/PLOT) ·
+[`SPRITEFREE`](https://github.com/brainboxdotcc/retro-rocket/wiki/SPRITEFREE)
