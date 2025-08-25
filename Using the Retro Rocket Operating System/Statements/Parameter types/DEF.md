@@ -18,7 +18,7 @@ Defines a **function** (`FN`) or **procedure** (`PROC`). The parameter list is o
 > [!NOTE]
 > `GLOBAL` is **only** used to pass variables into **child programs** spawned with
 > [`CHAIN`](https://github.com/brainboxdotcc/retro-rocket/wiki/CHAIN).  
-> It does **not** declare "global variables" for programme-wide scope inside a single program.
+> It does **not** declare "global variables" for program-wide scope inside a single program.
 > Use parameters and [`LOCAL`](https://github.com/brainboxdotcc/retro-rocket/wiki/LOCAL) to manage scope within your own code.
 
 ---
