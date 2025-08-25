@@ -1,9 +1,36 @@
 #### CHDIR
-```BASIC
+```basic
 CHDIR string-expression
 ```
-Change the current directory of the current process (CSD) to the new relative or absolute path provided by string-expression. Any path starting with a / is considered to be an absolute path, and any path not starting with / is considered to be relative to the current directory.
 
-The initial `/programs/init` process is launched with its CSD set to `/` (the root directory of the virtual file system) and any process launched from this point on will inherit the current directory of the current process.
+Changes the **current working directory** (CSD) of the running process to the path given by `string-expression`.
 
-`rocketsh` has a special built-in command for `chdir` (its short form is `cd`) to change directories, or you may directly use this BASIC keyword.
+- A path starting with `/` is treated as an **absolute** path.  
+- A path not starting with `/` is treated as **relative** to the current CSD.  
+- The initial process (`/programs/init`) starts with its CSD set to `/` (the root of the virtual filesystem).  
+- Any child process launched (via [`CHAIN`](https://github.com/brainboxdotcc/retro-rocket/wiki/CHAIN), for example) inherits the parent’s current directory at the time of launch.  
+
+> [!IMPORTANT]
+> Unlike Unix, Retro Rocket BASIC paths do **not** support `.` or `..`.  
+> Directory traversal is only possible by specifying absolute or relative names explicitly.
+
+---
+
+##### Example
+
+```basic
+CHDIR "/programs"
+CHAIN "demo"
+```
+
+This changes the current directory to `/programs`, then launches `demo` from that directory.
+
+---
+
+##### Notes
+- Paths must exist; if the target directory is invalid, an error occurs (catchable with [`ON ERROR`](https://github.com/brainboxdotcc/retro-rocket/wiki/ONERROR)).  
+- Paths are **case-insensitive**.  
+- `rocketsh` provides a built-in command `chdir` (or short form `cd`) which performs the same action directly from the shell.  
+- Changing the current directory affects file lookups for `OPENIN`, `CHAIN`, `LIBRARY`, and similar statements.
+
+**See also:** [`CHAIN`](https://github.com/brainboxdotcc/retro-rocket/wiki/CHAIN), [`LIBRARY`](https://github.com/brainboxdotcc/retro-rocket/wiki/LIBRARY)
