@@ -2,6 +2,7 @@
 * [Builtin Commands](https://github.com/brainboxdotcc/retro-rocket/wiki/builtins)
   * [cd](https://github.com/brainboxdotcc/retro-rocket/wiki/cd)
   * [chdir](https://github.com/brainboxdotcc/retro-rocket/wiki/chdir-command)
+  * [up](https://github.com/brainboxdotcc/retro-rocket/wiki/up-command)
   * [version](https://github.com/brainboxdotcc/retro-rocket/wiki/version)
 * [Included Programs](https://github.com/brainboxdotcc/retro-rocket/wiki/Included-Programs)
   * [ball](https://github.com/brainboxdotcc/retro-rocket/wiki/ball)
