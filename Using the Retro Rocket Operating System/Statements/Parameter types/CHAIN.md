@@ -10,6 +10,10 @@ The string expression must evaluate to the **filename** of a program accessible 
 - When the chained program terminates, control returns to the line immediately following the `CHAIN` statement in the calling program.  
 - Variables not marked as global are not visible to the chained program.
 
+> [!TIP]
+> `CHAIN` resolves relative paths from the **current working directory**.  
+> Use absolute paths (e.g. `/programs/login`) if you don’t want this to depend on `CHDIR`.
+
 ---
 
 ##### Example
