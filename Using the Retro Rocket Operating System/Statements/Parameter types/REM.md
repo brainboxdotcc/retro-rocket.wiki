@@ -5,10 +5,14 @@ REM any-text
 
 Adds a remark (comment) to your program. The interpreter **ignores the rest of the line** after `REM`.
 
-> [!IMPORTANT]
-> The apostrophe shorthand (`'`) is **not supported**. Use `REM` for comments.
->
-> Statement separators are not supported, so `REM` must be on a **line by itself**.
+> [!NOTE]
+> 
+> You can use the ' symbol in any line as a shorthand to place a comment on the end of that line. e.g.
+> 
+> ```basic
+> PRINT "owls" ' Show my favourite bird
+> ```
+> You do not need to use any special separator, the ' on its own is enough to indicate where the comment begins.
 
 ---
 
