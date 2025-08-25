@@ -8,7 +8,7 @@ The string expression must evaluate to the **filename** of a program accessible 
 
 - Any variables marked as [`GLOBAL`](https://github.com/brainboxdotcc/retro-rocket/wiki/GLOBAL) will be shared with the child program.  
 - When the chained program terminates, control returns to the line immediately following the `CHAIN` statement in the calling program.  
-- Variables not marked as global are discarded and not visible to the chained program.
+- Variables not marked as global are not visible to the chained program.
 
 ---
 
@@ -22,14 +22,14 @@ PRINT "Back again, X = "; X
 ```
 
 If `childprog` uses the global variable `X`, it will see the value `42`.  
-After `childprog` ends, execution resumes at line 50.
+After `childprog` ends, execution resumes.
 
 ---
 
 ##### Notes
-- Chained programs run in the **same interpreter instance**; no new process is created.  
+- Chained programs run in a **new interpreter instance** within a new process. The parent remains suspended until the child exits.
 - A chained program may itself issue `CHAIN` statements, nesting as required.  
 - If the file specified in `string-expression` cannot be found, an error is raised (and can be caught with [`ON ERROR`](https://github.com/brainboxdotcc/retro-rocket/wiki/ONERROR)).  
-- Unlike BBC BASIC, Retro Rocket’s `CHAIN` does **not** discard the caller — the parent program continues afterwards. This is closer to a subroutine call than a full program replacement.
+- Unlike BBC BASIC, Retro Rocket’s `CHAIN` does **not** discard the caller — the parent program continues afterwards.
 
 **See also:** [`GLOBAL`](https://github.com/brainboxdotcc/retro-rocket/wiki/GLOBAL), [`LIBRARY`](https://github.com/brainboxdotcc/retro-rocket/wiki/LIBRARY)
