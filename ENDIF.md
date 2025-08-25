@@ -11,4 +11,54 @@ ELSE
 ENDIF
 ```
 
-Indicates the end of a multi-line block IF statement. Can occur after a THEN part or an ELSE part. Note that `END IF` with spacing is also accepted as well as `ENDIF`.
+Marks the **end** of a multi-line `IF` block. `ENDIF` may follow either the `THEN` block (no `ELSE`) or the `ELSE` block.
+
+> [!IMPORTANT]
+> Only `ENDIF` is accepted. `END IF` (with a space) is **not** recognised.
+
+---
+
+##### Behaviour
+- A multi-line `IF` begins with `IF expression THEN` and must be closed by a matching `ENDIF`.
+- An optional `ELSE` may appear before the closing `ENDIF`.
+- `ENDIF` matches the **nearest unmatched** `IF`.
+
+> [!TIP]
+> The **single-line** form  
+> `IF expression THEN statement ELSE statement`  
+> does **not** use `ENDIF`.
+
+---
+
+##### Examples
+
+**IF with no ELSE**
+```basic
+IF SCORE >= 100 THEN
+    PRINT "LEVEL UP!"
+ENDIF
+```
+
+**IF with ELSE**
+```basic
+IF READY THEN
+    PRINT "GO!"
+ELSE
+    PRINT "WAIT..."
+ENDIF
+```
+
+**Nested IF blocks**
+```basic
+IF A > 0 THEN
+    IF B > 0 THEN
+        PRINT "A and B are positive"
+    ELSE
+        PRINT "A is positive, B is not"
+    ENDIF
+ELSE
+    PRINT "A is not positive"
+ENDIF
+```
+
+**See also:** [`IF`](https://github.com/brainboxdotcc/retro-rocket/wiki/IF) · [`ELSE`](https://github.com/brainboxdotcc/retro-rocket/wiki/ELSE)
