@@ -11,25 +11,27 @@ Arrays are **zero-indexed** and **range-checked**: the lowest valid index is `0`
 
 **Integer array**
 ```basic
-DIM N,5          : REM indices 0..4
+REM indices 0..4
+DIM N,5
 FOR I = 0 TO 4
     N(I) = I * I
 NEXT
-PRINT N(2)       : REM 4
+REM 4
+PRINT N(2)
 ```
 
 **String array**
 ```basic
-DIM NAMES$,3     : REM indices 0..2
+DIM NAMES$,3
 NAMES$(0) = "ALPHA"
 NAMES$(1) = "BETA"
 NAMES$(2) = "GAMMA"
-PRINT NAMES$(1)  : REM BETA
+PRINT NAMES$(1)
 ```
 
 **Real array**
 ```basic
-DIM VALUES#,4    : REM indices 0..3
+DIM VALUES#,4
 VALUES#(0) = 0.5
 VALUES#(1) = 1.5
 ```
