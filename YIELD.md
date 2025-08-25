@@ -3,63 +3,35 @@
 YIELD
 ```
 
-Hints to the scheduler that your program is willing to **yield the CPU** so other processes can run.  
-`YIELD` returns immediately; it does **not** sleep or wait.
+> [!WARNING]
+> **Deprecated / discouraged.**  
+> `YIELD` is not required in Retro Rocket BASIC and may be removed. It does not solve any real problem and simply wastes time.
 
-> [!NOTE]
-> In normal code you **should not need** to call `YIELD`.  
-> Blocking operations such as `INPUT`, `SOCKREAD`, file I/O, and similar already give up the CPU while they wait.
+`YIELD` was intended as a hint to let other work run, but Retro Rocket’s scheduler already **pre-empts BASIC automatically at the end of every line**.  
+A BASIC program **cannot monopolise the CPU**, so inserting `YIELD` calls has **no scheduling benefit**.
 
 ---
 
 ### Behaviour
 
-- **Non-blocking**: control returns to your program straight away.
-- **No timing guarantee**: it does not pause for a specific duration or advance timers.
-- **No side effects**: it does not flush output, present graphics, or change any program state.
-
-> [!TIP]
-> If you actually want a pause, use [`SLEEP`](https://github.com/brainboxdotcc/retro-rocket/wiki/SLEEP) (seconds resolution).  
+- Executes as a **no-op** for control flow and timing; it does not pause or advance timers.
+- Does **not** improve responsiveness; the interpreter yields naturally after each completed line.
+- Adds a small amount of overhead if sprinkled inside loops.
 
 ---
 
-### Examples
+### Example (for illustration only)
 
-**Occasional yield inside a long compute loop**
 ```basic
-COUNT = 0
-N = 0
-WHILE N < 2000000
-    N = N + 1
-
-    COUNT = COUNT + 1
-    IF COUNT = 10000 THEN
-        YIELD
-        COUNT = 0
-    ENDIF
-ENDWHILE
-PRINT "Done"
+PRINT "A"
+YIELD
+PRINT "B"
 ```
 
-**Polling loop that avoids a hot spin**
-```basic
-READY = 0
-
-REPEAT
-    REM perform a small amount of work, then yield
-    YIELD
-UNTIL READY <> 0
-PRINT "Ready"
-```
+The output and timing are effectively the same as omitting `YIELD`.
 
 ---
 
-### Notes
-- Place `YIELD` at **natural checkpoints** in your loop body rather than every iteration.
-- Do not expect `YIELD` to make time-based code accurate; it is a hint, not a delay.
-- For user input, network I/O, and file reads/writes, prefer the normal blocking calls; they already avoid busy-waiting.
+### Alternatives
 
-**See also:**  
-[`SLEEP`](https://github.com/brainboxdotcc/retro-rocket/wiki/SLEEP) ·
-[`INPUT`](https://github.com/brainboxdotcc/retro-rocket/wiki/INPUT) ·
-[`SOCKREAD`](https://github.com/brainboxdotcc/retro-rocket/wiki/SOCKREAD)
+- If you want an **actual pause**, use [`SLEEP`](https://github.com/brainboxdotcc/retro-rocket/wiki/SLEEP) (seconds resolution).
