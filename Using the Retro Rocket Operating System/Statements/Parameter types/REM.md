@@ -13,6 +13,12 @@ Adds a remark (comment) to your program. The interpreter **ignores the rest of t
 > PRINT "owls" ' Show my favourite bird
 > ```
 > You do not need to use any special separator, the ' on its own is enough to indicate where the comment begins.
+> Inside a **string literal** (delimited by double quotes), an apostrophe is just a character:
+> it does **not** start a comment.  
+> Example:
+> ```basic
+> PRINT "It's fine"` ' Prints the apostrophe
+> ```
 
 ---
 
