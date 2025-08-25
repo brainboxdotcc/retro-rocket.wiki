@@ -38,7 +38,6 @@ Draws a filled green circle centred at `(200,200)` with radius `50`.
 ##### Notes
 - Coordinates are in **screen pixels**; `(0,0)` is the top-left corner.  
 - Circles are clipped at the screen edges if they extend beyond the display.  
-- The fourth parameter must be explicitly `TRUE` or `FALSE`.  
 - [`GCOL`](https://github.com/brainboxdotcc/retro-rocket/wiki/GCOL) accepts a 24-bit RGB colour, usually constructed with [`RGB`](https://github.com/brainboxdotcc/retro-rocket/wiki/RGB).
 
 **See also:** [`GCOL`](https://github.com/brainboxdotcc/retro-rocket/wiki/GCOL), [`LINE`](https://github.com/brainboxdotcc/retro-rocket/wiki/LINE), [`RECTANGLE`](https://github.com/brainboxdotcc/retro-rocket/wiki/RECTANGLE)
