@@ -70,9 +70,8 @@ PROCbox("HELLO")
 
 ```basic
 DEF FNhypot(X, Y)
-    LOCAL XSQ, YSQ
-    XSQ = X * X
-    YSQ = Y * Y
+    LOCAL XSQ = X * X
+    LOCAL YSQ = Y * Y
 = SQRT(XSQ + YSQ)
 ```
 
