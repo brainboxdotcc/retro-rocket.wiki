@@ -11,12 +11,10 @@ Arrays are **zero-indexed** and **range-checked**: the lowest valid index is `0`
 
 **Integer array**
 ```basic
-REM indices 0..4
 DIM N,5
 FOR I = 0 TO 4
     N(I) = I * I
 NEXT
-REM 4
 PRINT N(2)
 ```
 
