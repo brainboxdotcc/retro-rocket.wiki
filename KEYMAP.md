@@ -1,12 +1,35 @@
 #### KEYMAP
-
 ```basic
 KEYMAP string-expression
 ```
-Load a new system keyboard mapping from /system/keymaps.
 
-The file should match the name specified, e.g. if you execute:
+Loads a **keyboard mapping** by name from the `/system/keymaps` directory.
+
+- The value of `string-expression` should be the **map name** (for example `"en-GB"`).  
+- The interpreter will try to load `/system/keymaps/<name>.keymap`.  
+  Example: `KEYMAP "en-GB"` → `/system/keymaps/en-GB.keymap`.
+- Paths are **case-insensitive**.  
+- `.` and `..` are **not supported** in paths.
+
+> [!WARNING]
+> Only the keymaps that actually exist under `/system/keymaps` can be loaded.  
+> Do not assume a particular layout is available.
+
+> [!TIP]
+> If a keymap cannot be found or loaded, a runtime error is raised (catchable with
+> [`ON ERROR`](https://github.com/brainboxdotcc/retro-rocket/wiki/ONERROR)).
+
+---
+
+##### Example
+
 ```basic
+REM Load British English keyboard layout (if installed)
 KEYMAP "en-GB"
 ```
-Then the system will attempt to load /system/keymaps/en-GB.keymap.
+
+---
+
+##### Notes
+- The setting affects how keyboard input is interpreted by the system.  
+- To see which keymaps are present, inspect the `/system/keymaps` directory with your usual tools.
