@@ -1,6 +1,6 @@
 #### CHAIN
 ```basic
-CHAIN string-expression
+CHAIN string-expression[,boolean-expression]
 ```
 
 Starts a new BASIC program, pausing the current program until the new one finishes.  
@@ -9,6 +9,7 @@ The string expression must evaluate to the **filename** of a program accessible 
 - Any variables marked as [`GLOBAL`](https://github.com/brainboxdotcc/retro-rocket/wiki/GLOBAL) will be shared with the child program.  
 - When the chained program terminates, control returns to the line immediately following the `CHAIN` statement in the calling program.  
 - Variables not marked as global are not visible to the chained program.
+- If the optional boolean expression is included and evaluates to true, the program will be launched as a task in the background and the caller will resume immediately.
 
 > [!TIP]
 > `CHAIN` resolves relative paths from the **current working directory**.  
