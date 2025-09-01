@@ -1,5 +1,3 @@
-# Writing Tasks
-
 A **task** in Retro Rocket is a background process. Unlike a normal *program* that runs in the foreground and owns the console, a *task* runs independently of the shell and continues until explicitly terminated.  
 
 Tasks can be used for long-running background services, or even as **device drivers** (for example, the `ps2mouse` task which implements the mouse driver entirely in BASIC).
