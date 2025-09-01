@@ -85,7 +85,7 @@
     * [ON ERROR](https://github.com/brainboxdotcc/retro-rocket/wiki/ONERROR)
     * [OUTPORT](https://github.com/brainboxdotcc/retro-rocket/wiki/OUTPORT)
     * [OUTPORTW](https://github.com/brainboxdotcc/retro-rocket/wiki/OUTPORTW)
-    * [OUTPORDT](https://github.com/brainboxdotcc/retro-rocket/wiki/OUTPORTD)
+    * [OUTPORTD](https://github.com/brainboxdotcc/retro-rocket/wiki/OUTPORTD)
     * [OUTPORTQ](https://github.com/brainboxdotcc/retro-rocket/wiki/OUTPORTQ)
     * [POKE](https://github.com/brainboxdotcc/retro-rocket/wiki/POKE)
     * [POKEW](https://github.com/brainboxdotcc/retro-rocket/wiki/POKEW)
