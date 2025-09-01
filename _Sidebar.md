@@ -222,3 +222,5 @@
       * [TAN](https://github.com/brainboxdotcc/retro-rocket/wiki/TAN)
   * [System Libraries](https://github.com/brainboxdotcc/retro-rocket/wiki/System-Libraries)
     * [ansi](https://github.com/brainboxdotcc/retro-rocket/wiki/ansi)
+    * [mouse](https://github.com/brainboxdotcc/retro-rocket/wiki/mouse)
+  * [Writing Tasks](https://github.com/brainboxdotcc/retro-rocket/wiki/Writing-Tasks)
